@@ -1,0 +1,1079 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>연애 사주 앱 사업 리서치</title>
+<meta name="description" content="연애 특화 사주 상담 + 궁합 매칭 서비스 사업기획 리서치 리포트: 시장, 고객 조사, 경쟁사 후기, USP, 기능, 운영 방식, PMF 검증 플랜">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#faf7f4; --paper:#ffffff; --ink:#1f1a24; --ink2:#4a4252; --mute:#857c8d; --line:#ebe4ea;
+  --brand:#7a2e5c; --brand2:#b4477d; --brandSoft:#f7e8f0; --gold:#b8862e; --goldSoft:#fbf3e2;
+  --ok:#2f7d5b; --okSoft:#e6f4ec; --bad:#b23b3b; --badSoft:#fbeaea; --info:#3a5f9e; --infoSoft:#e8eef9;
+  --r:16px; --shadow:0 1px 2px rgba(40,20,40,.04),0 6px 24px rgba(60,20,50,.06);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:16px;line-height:1.7;word-break:keep-all;overflow-wrap:anywhere}
+a{color:var(--brand)}
+h1,h2,h3,h4{line-height:1.35;letter-spacing:-.02em;margin:0}
+p{margin:.5em 0}
+ul,ol{padding-left:1.25em;margin:.4em 0}
+li{margin:.2em 0}
+small{color:var(--mute)}
+/* layout */
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:40px}
+nav.toc{position:sticky;top:20px;align-self:start;max-height:calc(100vh - 40px);overflow:auto;padding:20px 0;font-size:14px}
+nav.toc .tt{font-weight:800;color:var(--brand);margin-bottom:10px;font-size:13px;letter-spacing:.08em}
+nav.toc a{display:block;padding:6px 10px;border-radius:8px;color:var(--ink2);text-decoration:none;line-height:1.4}
+nav.toc a:hover,nav.toc a.on{background:var(--brandSoft);color:var(--brand)}
+main{min-width:0;padding-bottom:80px}
+/* hero */
+.hero{background:linear-gradient(135deg,#3b1530 0%,#7a2e5c 55%,#b4477d 100%);color:#fff;padding:56px 16px 48px}
+.hero .in{max-width:1180px;margin:0 auto}
+.hero .kick{display:inline-block;font-size:12px;letter-spacing:.14em;font-weight:700;background:rgba(255,255,255,.14);padding:6px 12px;border-radius:99px}
+.hero h1{font-size:clamp(28px,5vw,46px);margin:16px 0 12px;font-weight:800}
+.hero p.lead{font-size:clamp(15px,2.2vw,18px);opacity:.92;max-width:760px}
+.hero .meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:13px;opacity:.85}
+/* section */
+section{padding-top:56px;scroll-margin-top:70px}
+.sec-no{font-size:12px;font-weight:800;color:var(--brand2);letter-spacing:.12em}
+section>h2{font-size:clamp(22px,3.4vw,30px);margin:6px 0 10px;font-weight:800}
+section>.desc{color:var(--ink2);margin-bottom:22px}
+h3{font-size:19px;margin:30px 0 12px;font-weight:750}
+h4{font-size:16px;margin:0 0 8px;font-weight:700}
+/* cards */
+.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:20px;box-shadow:var(--shadow)}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpi{padding:18px}
+.kpi .n{font-size:clamp(22px,3vw,30px);font-weight:800;color:var(--brand);letter-spacing:-.03em;line-height:1.2}
+.kpi .l{font-size:13.5px;color:var(--ink2);margin-top:6px;line-height:1.5}
+.kpi .s{font-size:11.5px;color:var(--mute);margin-top:6px}
+.callout{border-radius:var(--r);padding:18px 20px;margin:16px 0;border:1px solid}
+.callout.brand{background:var(--brandSoft);border-color:#ecd0de}
+.callout.gold{background:var(--goldSoft);border-color:#efdcb4}
+.callout.ok{background:var(--okSoft);border-color:#c8e6d5}
+.callout.bad{background:var(--badSoft);border-color:#f0cccc}
+.callout.info{background:var(--infoSoft);border-color:#cfdbf1}
+.callout b.t{display:block;margin-bottom:4px}
+.big-q{font-size:clamp(18px,2.6vw,22px);font-weight:750;line-height:1.5;color:var(--brand);margin:6px 0}
+/* tags */
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;background:var(--brandSoft);color:var(--brand);margin:2px 3px 2px 0;white-space:nowrap}
+.tag.ok{background:var(--okSoft);color:var(--ok)}
+.tag.bad{background:var(--badSoft);color:var(--bad)}
+.tag.gold{background:var(--goldSoft);color:var(--gold)}
+.tag.info{background:var(--infoSoft);color:var(--info)}
+.str{color:var(--brand2);letter-spacing:1px;font-size:13px;white-space:nowrap}
+/* tables */
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:var(--r);background:var(--paper);margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+th,td{padding:11px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:#f6f0f4;font-weight:700;color:var(--ink2);font-size:13px;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+td b{color:var(--ink)}
+.scroll-hint{display:none;font-size:12px;color:var(--mute);margin-top:-4px}
+/* reviews */
+.rv{display:grid;gap:14px}
+.rv .card h4{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.rv .card h4 .sub{font-size:12.5px;font-weight:500;color:var(--mute)}
+.pc{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
+.pc>div{border-radius:12px;padding:12px 14px;font-size:14px}
+.pc .p{background:var(--okSoft)}
+.pc .c{background:var(--badSoft)}
+.pc .h{font-weight:800;font-size:12.5px;margin-bottom:4px}
+.pc .p .h{color:var(--ok)} .pc .c .h{color:var(--bad)}
+.pc ul{padding-left:1.1em}
+q,.quote{quotes:"“" "”"}
+.qlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.qlist div{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--brand2);border-radius:10px;padding:10px 14px;font-size:14.5px}
+.qlist div small{display:block;margin-top:2px}
+/* persona */
+.persona{border-top:4px solid var(--brand2)}
+.persona .who{font-size:13px;color:var(--mute)}
+.persona dl{margin:10px 0 0;font-size:14px}
+.persona dt{font-weight:700;color:var(--brand);margin-top:8px;font-size:13px}
+.persona dd{margin:2px 0 0}
+/* usp */
+.usp{position:relative;padding-top:26px}
+.usp .no{position:absolute;top:-12px;left:18px;background:var(--brand);color:#fff;font-weight:800;font-size:13px;padding:4px 12px;border-radius:99px}
+.usp .why{font-size:13px;color:var(--ink2);border-top:1px dashed var(--line);margin-top:10px;padding-top:8px}
+/* mock phone */
+.mock{background:#1f1a24;border-radius:26px;padding:12px;max-width:300px;margin:0 auto}
+.mock .scr{background:#fff;border-radius:18px;padding:14px;font-size:13px;min-height:200px}
+.bub{border-radius:14px;padding:9px 12px;margin:6px 0;max-width:88%;line-height:1.5}
+.bub.me{background:var(--brand);color:#fff;margin-left:auto}
+.bub.ai{background:#f3edf2}
+.bub.ai b{color:var(--brand)}
+/* roadmap */
+.road{display:grid;gap:14px;grid-template-columns:repeat(4,minmax(0,1fr))}
+.road .card{border-top:4px solid var(--gold)}
+.road .ph{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:.08em}
+.road h4{margin-top:4px}
+.road ul{font-size:14px}
+.road .gate{margin-top:10px;font-size:12.5px;background:var(--goldSoft);border-radius:8px;padding:8px 10px}
+/* features */
+.feat td:first-child{white-space:nowrap}
+.pri{font-weight:800;font-size:12px;padding:2px 8px;border-radius:6px;white-space:nowrap}
+.p0{background:var(--brand);color:#fff}.p1{background:var(--brandSoft);color:var(--brand)}.p2{background:#eee;color:#666}
+/* map */
+.pmap{display:grid;grid-template-columns:110px repeat(2,minmax(0,1fr));gap:8px;font-size:13.5px}
+.pmap .hd{font-weight:800;color:var(--ink2);text-align:center;font-size:12.5px;padding:6px}
+.pmap .rh{font-weight:800;color:var(--ink2);font-size:12.5px;display:flex;align-items:center}
+.pmap .cell{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.pmap .cell.hot{background:var(--brandSoft);border:2px dashed var(--brand2)}
+.foot{margin-top:60px;padding:24px 0;border-top:1px solid var(--line);font-size:13px;color:var(--mute)}
+.src{font-size:13px;columns:2;column-gap:28px}
+.src li{break-inside:avoid;margin-bottom:4px}
+.chk li{list-style:none;position:relative;padding-left:4px}
+.chk{padding-left:1.2em}
+.chk li::before{content:"☐";position:absolute;left:-1.2em;color:var(--brand)}
+/* mobile nav */
+.mnav{display:none}
+@media (max-width:960px){
+  .wrap{grid-template-columns:minmax(0,1fr);gap:0}
+  nav.toc{display:none}
+  .mnav{display:block;position:sticky;top:0;z-index:20;background:rgba(250,247,244,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .mnav .bar{display:flex;gap:6px;overflow-x:auto;padding:10px 16px;scrollbar-width:none}
+  .mnav .bar::-webkit-scrollbar{display:none}
+  .mnav a{flex:0 0 auto;font-size:13px;font-weight:600;padding:6px 12px;border-radius:99px;background:var(--paper);border:1px solid var(--line);color:var(--ink2);text-decoration:none}
+  .mnav a.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .g4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .g3{grid-template-columns:minmax(0,1fr)}
+  .road{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .scroll-hint{display:block}
+}
+@media (max-width:640px){
+  body{font-size:15.5px}
+  .g2,.road,.qlist{grid-template-columns:minmax(0,1fr)}
+  .pc{grid-template-columns:minmax(0,1fr)}
+  .card{padding:16px}
+  section{padding-top:44px}
+  .hero{padding:40px 16px 34px}
+  .src{columns:1}
+  .pmap{grid-template-columns:minmax(0,1fr)}
+  .pmap .hd.blank{display:none}
+  .pmap .hd{display:none}
+  .pmap .rh{margin-top:8px}
+  .pmap .cell::before{content:attr(data-h);display:block;font-size:11.5px;font-weight:800;color:var(--mute);margin-bottom:2px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="in">
+    <span class="kick">BUSINESS RESEARCH REPORT · 2026.12</span>
+    <h1>“이 사람은 왜 이러지?”에서<br>“이 사람은 이런 사람이구나”로</h1>
+    <p class="lead">연애 특화 사주 상담 + 궁합 매칭 서비스 사업기획 리서치. 시장, 고객 조사(5개 세그먼트), 경쟁사 30여 곳, 실사용 후기 장단점, USP·기능, 운영 방식, PMF 검증 플랜까지 정리했습니다.</p>
+    <div class="meta"><span>조사 기준일 2026-12-06</span><span>방법: 웹 리서치 4트랙 병렬 + 위키(사업·서비스 기획, 고객 조사 방법론) 적용</span><span>앱스토어·커뮤니티·기사·설문 출처 120+건</span></div>
+  </div>
+</header>
+
+<div class="mnav"><div class="bar" id="mbar"></div></div>
+
+<div class="wrap">
+<nav class="toc" id="toc">
+  <div class="tt">CONTENTS</div>
+  <a href="#s0">00 한 장 요약</a>
+  <a href="#s1">01 출발점과 문제 정의</a>
+  <a href="#s2">02 시장 맥락</a>
+  <a href="#s3">03 고객 조사: 사주 소비자</a>
+  <a href="#s4">04 고객 조사: 연애 고민자</a>
+  <a href="#s5">05 고객 조사: 사주×연애</a>
+  <a href="#s6">06 고객 조사: 매칭앱·결정사</a>
+  <a href="#s7">07 고객 조사: AI 상담</a>
+  <a href="#s8">08 경쟁사 지도</a>
+  <a href="#s9">09 경쟁사 후기 장단점</a>
+  <a href="#s10">10 불만·칭찬 TOP 종합</a>
+  <a href="#s11">11 페르소나</a>
+  <a href="#s12">12 USP·와우 포인트</a>
+  <a href="#s13">13 필요한 기능</a>
+  <a href="#s14">14 운영 방식·수익 모델</a>
+  <a href="#s15">15 리스크와 대응</a>
+  <a href="#s16">16 PMF 검증 플랜</a>
+  <a href="#s17">17 결정할 것</a>
+  <a href="#s18">출처</a>
+</nav>
+
+<main>
+
+<!-- 00 -->
+<section id="s0">
+  <div class="sec-no">00 · EXECUTIVE SUMMARY</div>
+  <h2>한 장 요약</h2>
+  <p class="desc">결론부터. 수요는 확실하고, 시장은 붐비지만 <b>“깊은 연애 상담 + 궁합 매칭 + 매칭 후 코칭”을 묶은 자리</b>는 아직 비어 있습니다.</p>
+
+  <div class="grid g4">
+    <div class="card kpi"><div class="n">1.4조 원</div><div class="l">국내 사주·운세·타로 시장(추정, 2024)</div><div class="s">혁신의숲 추정치, 공식 통계 없음</div></div>
+    <div class="card kpi"><div class="n">70%</div><div class="l">20대 점술 서비스 이용 경험 (30대 72%)</div><div class="s">엠브레인 2026, n=1,200</div></div>
+    <div class="card kpi"><div class="n">월 10억</div><div class="l">연애 특화 AI 사주 ‘타이트사주’ 월매출 (재구매 35%)</div><div class="s">한국경제·머니투데이 2026</div></div>
+    <div class="card kpi"><div class="n">62.5%</div><div class="l">미혼 20~49세 중 현재 연애 안 함. 그래도 연애 의향 3.8/5</div><div class="s">PMI 2026, 서울가족보고서 2025</div></div>
+  </div>
+
+  <div class="tw" style="margin-top:18px"><table>
+    <thead><tr><th>축</th><th>핵심 발견</th><th>의미</th></tr></thead>
+    <tbody>
+      <tr><td><b>수요</b></td><td>2030의 70%가 점술을 써 봤지만 “믿는다”는 20대 27%. 이용 이유 1위는 <b>불안 해소(54%)</b></td><td>고객은 ‘정답’이 아니라 <b>불안을 다룰 언어와 다음 행동의 근거</b>를 삽니다. “운명 판정이 아니라 이해의 도구”라는 창업자 관점이 시장 행동과 정확히 맞습니다.</td></tr>
+      <tr><td><b>돈 되는 주제</b></td><td>연애·재회·궁합이 사주 매출 1순위. 썸 → 연애운 → 속궁합 → 결혼운으로 연쇄 구매</td><td>연애 특화는 옳은 선택. 다만 경쟁사는 ‘욕망 자극형(재회·환승·29금)’으로 가고 있어 <b>‘이해·존중형’은 겹치지 않는 포지션</b>입니다.</td></tr>
+      <tr><td><b>경쟁</b></td><td>사주 소개팅 앱은 이미 8개 이상(여운, 미리 소개팅, 사주연, fatey 등). 전부 소규모, 구조는 “생년월일 → 궁합 점수 → 하루 1~3명 추천”으로 동일</td><td>매칭만으로는 차별화가 안 됩니다. 1위가 없고, <b>상담 깊이와 매칭 후 코칭</b>이 빈칸.</td></tr>
+      <tr><td><b>최대 불만</b></td><td>사주앱: 과금 유도, 돌려막기 해석, 부정적 해석의 상처. 매칭앱: 사기·가짜 계정·진정성 없음. AI: 계산 오류, 뻔한 답, 맞장구</td><td>“틀림”보다 <b>“상처”와 “착취”</b>가 문제. ‘불안으로 팔지 않는다’를 공개 약속하는 것만으로 차별화가 됩니다.</td></tr>
+      <tr><td><b>위협</b></td><td>ChatGPT 사주 GPT 상위 3개 누적 590만 명. 점신·포스텔러 MAU 감소</td><td>범용 AI가 못 하는 것(정확한 만세력, 두 사람 맥락 기억, 반아첨 조언, 매칭 네트워크, 사람 상담 연결)이 해자입니다.</td></tr>
+      <tr><td><b>순서</b></td><td>해외 점성술 데이팅앱(Struck, NUiT)은 모두 틈새에 머묾. 콘텐츠·상담 앱(Co-Star MAU 430만, Nebula ARR 약 5천만 달러)은 성공</td><td><b>상담·콘텐츠로 여성 유저를 먼저 모으고 → 매칭을 붙이는 순서</b>가 안전합니다. 데이팅앱 고질병인 남초(8:2)도 함께 해결됩니다.</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="callout brand">
+    <b class="t">추천 포지셔닝 (한 문장)</b>
+    <div class="big-q">“냉정하지만 내 편인 연애 상담 언니·오빠가, 사주로 그 사람의 사용설명서를 읽어 준다.”</div>
+    <small>팩트는 냉정하게, 전달은 따뜻하게. 불안을 팔지 않고 다음 행동을 알려 주는 연애 사주. 상담으로 신뢰를 쌓은 뒤, 서로 동의한 사람끼리만 궁합을 여는 매칭으로 확장.</small>
+  </div>
+</section>
+
+<!-- 01 -->
+<section id="s1">
+  <div class="sec-no">01 · PROBLEM</div>
+  <h2>출발점과 문제 정의</h2>
+  <p class="desc">창업자가 이미 갖고 있는 ‘검증된 능력’에서 출발합니다. PMF 피라미드(타깃 고객 → 충족 안 된 니즈 → 가치 제안 → 기능 → UX)의 아래 두 층부터 정리했습니다.</p>
+  <div class="grid g2">
+    <div class="card">
+      <h4>창업자의 자산 (Unfair advantage)</h4>
+      <ul>
+        <li>주변 동생들이 반복해서 찾아오는 <b>연애 상담 실력</b>: 상대 성향을 파악하고 “네가 이렇게 하면 그는 이렇게 반응할 것”을 예측, 대부분 적중</li>
+        <li><b>냉정하면서도 따뜻한</b> 화법: 듣기 좋은 말이 아니라 맞는 말을, 상처 주지 않게</li>
+        <li>사주를 <b>판정이 아닌 이해·존중의 도구</b>로 쓰는 관점: “왜 이러지?” → “이런 사람이구나”</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>시장이 겪는 문제</h4>
+      <ul>
+        <li>만날 곳이 없다: 연애 안 하는 이유 1위 <b>만남 기회 부족(24.7%)</b></li>
+        <li>시간·감정 낭비가 두렵다: <b>감정 소모 회피(21.6%)</b>, 연애가 부담스러운 이유 1위 <b>시간·감정 에너지(45.7%)</b></li>
+        <li>그런데 연애는 하고 싶다: 연애 의향 3.8/5, 진지한 연애 원함 약 60%</li>
+        <li>상담할 곳이 마땅치 않다: 친구는 지치고 편향, 점집은 비싸고 상술, AI는 뻔하고 맞장구</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout gold">
+    <b class="t">핵심 긴장 (우리가 풀 문제)</b>
+    “연애는 하고 싶다. 하지만 맞지 않는 사람에게 시간과 감정을 버리고 싶지 않다.” 이 모순을 풀어 주는 것이 서비스의 존재 이유입니다. 사주는 그 도구이고, 상담 실력이 품질을, 매칭이 규모를 만듭니다.
+  </div>
+</section>
+
+<!-- 02 -->
+<section id="s2">
+  <div class="sec-no">02 · MARKET</div>
+  <h2>시장 맥락</h2>
+  <p class="desc">위키의 시장 프레이밍 방식(TAM → SAM → SOM, 진입 시장은 ‘우리 수단으로 이길 수 있는 곳’으로 자른다)을 적용했습니다.</p>
+
+  <div class="grid g3">
+    <div class="card kpi"><div class="n">TAM ≈ 1.6조</div><div class="l">사주·운세 1.4조(추정) + 데이팅앱 인앱 약 2천억(월 약 166억 원 × 12)</div><div class="s">결정사 듀오 단독 매출 483억 원은 별도</div></div>
+    <div class="card kpi"><div class="n">SAM: 2030 연애 운세·상담</div><div class="l">사주 이용자의 핵심은 2030 여성(60~80%). 연애·궁합·재회가 매출 1순위 테마</div><div class="s">타이트사주 월 10억, 사주나루(상담) 연 400억</div></div>
+    <div class="card kpi"><div class="n">SOM(가정)</div><div class="l">1년 차 유료 1만 명 × 연 ARPU 2만 원 = <b>연 2억 원</b>. 2년 차 상담사·매칭 붙여 10억 원 목표</div><div class="s">검증 전 가정치. 16장 게이트로 확인</div></div>
+  </div>
+
+  <h3>플랫폼별 규모 (벤치마크)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>구분</th><th>서비스</th><th>규모</th><th>시사점</th></tr></thead>
+    <tbody>
+      <tr><td>사람 상담</td><td><b>사주나루</b></td><td>2024 매출 400억, 영업이익 79억, 상담사 약 1,000명</td><td>고관여 연애 질문은 고단가 상담으로 이어진다</td></tr>
+      <tr><td>사람 상담</td><td>사주천궁 / 천명</td><td>매출 약 275억 / 연 50억대</td><td>상담 플랫폼이 콘텐츠 앱보다 매출이 큼</td></tr>
+      <tr><td>종합 운세 앱</td><td><b>점신</b></td><td>누적 1,900만 다운로드, MAU 80만~150만(시점별), 2030 65%</td><td>광고 많은 레거시 UX, GPT 대체로 MAU 하락</td></tr>
+      <tr><td>종합 운세 앱</td><td>포스텔러</td><td>연매출 100억 돌파, MAU 약 63만~130만(집계별)</td><td>캐릭터·디자인 브랜드, 매칭 없음</td></tr>
+      <tr><td>AI 사주(연애 특화)</td><td><b>타이트사주</b></td><td>누적 500만, 월매출 1천만 원 → 10억 원(1년), 2030 여성 70%</td><td>가장 직접적인 레퍼런스. 연애 퍼널 데이터 보유</td></tr>
+      <tr><td>AI 컴패니언</td><td>젠디</td><td>월매출 1억 원 돌파, 유료 전환 약 30%</td><td>캐릭터 상담 + 기록이 전환을 만든다</td></tr>
+      <tr><td>데이팅</td><td>위피 / 틴더 / 글램</td><td>국내 인앱 월 약 1,200만 달러(2025.8 역대 최고), 다운로드당 매출 14달러</td><td>다운로드는 줄고 객단가는 오름. 남성 비율 79~86%</td></tr>
+      <tr><td>결정사</td><td>듀오</td><td>2025 매출 483억, 5회 만남 200만~300만 원대</td><td>‘조건 맞는 사람에게만 시간 쓰고 싶다’ 수요의 고가 버전</td></tr>
+      <tr><td>오프라인</td><td>로테이션 소개팅 / 문토</td><td>검색량 1년 새 14배 / 문토 연 거래액 122억</td><td>“감정 소모 적은 만남” 트렌드. 매칭 콜드스타트 채널로 활용 가능</td></tr>
+    </tbody>
+  </table></div>
+  <p class="scroll-hint">← 표는 좌우로 밀어서 볼 수 있습니다</p>
+
+  <h3>트렌드 5가지</h3>
+  <div class="grid g2">
+    <div class="card"><h4>① 믿지 않지만 본다</h4>20대 사주 신뢰 27%인데 AI 사주 경험 46%. “운명은 타고난다+노력으로 바뀐다” 41%. 사주는 MBTI처럼 <b>자기이해 언어</b>가 됐습니다.</div>
+    <div class="card"><h4>② AI 사주 붐과 GPT 잠식</h4>사주 GPT 누적 300만·200만·90만 명. 차별점은 모델이 아니라 <b>만세력 데이터·해석 설계·기억</b>으로 이동.</div>
+    <div class="card"><h4>③ 데이팅은 ‘적게, 진지하게’</h4>앱 피로 78%(미국). 하루 1명, 정오 1회, 주 3명 같은 <b>소수 정예 추천</b>이 호평. 로테이션 소개팅 14배 성장.</div>
+    <div class="card"><h4>④ K-무속·사주 콘텐츠의 대중화</h4>‘운명전쟁49’, ‘신들린 연애’ 등 예능 흥행. 틴더 한국 프로필에서 ‘사주’ 언급 4배, 별자리 모드 도입 후 여성 ‘좋아요’ 약 20% 상승.</div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section id="s3">
+  <div class="sec-no">03 · CUSTOMER ① 사주 소비자</div>
+  <h2>사주·운세 소비자</h2>
+  <p class="desc">왜 보는가, 무엇이 불편한가, 무엇을 바라는가. 신호 강도는 여러 출처에서 반복되는 정도(★5 최강)입니다.</p>
+  <div class="grid g4">
+    <div class="card kpi"><div class="n">54.2%</div><div class="l">이용 이유 1위 “불안감 해소”</div></div>
+    <div class="card kpi"><div class="n">71%</div><div class="l">유료 이용자 중 실제 의사결정에 참고</div></div>
+    <div class="card kpi"><div class="n">여 58% / 남 22%</div><div class="l">돈 내고 본 경험 (20대 남성은 8%)</div></div>
+    <div class="card kpi"><div class="n">약 30%</div><div class="l">포스텔러 이용자 중 십성·신살 용어 설명 클릭</div></div>
+  </div>
+
+  <h3>동기 (Jobs-to-be-done)</h3>
+  <ol>
+    <li><b>불안을 잠깐이라도 낮추고 싶다</b>: 정서적 과업, 가장 강함</li>
+    <li><b>나를 설명할 언어가 필요하다</b>: MBTI보다 서사가 풍부한 자기이해 도구</li>
+    <li><b>통제감</b>: “내가 뭐라도 하고 있다”는 느낌</li>
+    <li><b>친구와의 놀이</b>: 결과 인증, 친구끼리 풀이 바꿔 읽기</li>
+    <li><b>결정의 참고</b>: 유료 이용자 71%가 실제 결정에 반영</li>
+  </ol>
+
+  <h3>페인포인트</h3>
+  <div class="tw"><table>
+    <thead><tr><th>페인포인트</th><th>강도</th><th>근거</th></tr></thead>
+    <tbody>
+      <tr><td><b>부정적 해석에 상처, 불안을 이용한 추가 결제</b></td><td><span class="str">★★★★★</span></td><td>“난생처음 사주 봤는데 기분만 안 좋으네요”(다모앙, 의역). 점신 유료 이용자도 “낮은 운세 점수가 불안감을 준다”. 굿·부적 강요 불신</td></tr>
+      <tr><td><b>뻔한 해석, 돌려막기</b></td><td><span class="str">★★★★★</span></td><td>헬로우봇: 지인과 신년운세가 “토씨 하나 안 틀리고” 같음. Co-Star: “5일 연속 몇 단어만 바뀐 리딩”</td></tr>
+      <tr><td><b>과금 유도, 페이월</b></td><td><span class="str">★★★★★</span></td><td>“돈 꽤 날림”, “유료로 너무 전환돼서 안 씀”, 포인트 230→250p 인상, 최소 결제 3만 원</td></tr>
+      <tr><td>맹신·의존 우려</td><td><span class="str">★★★★</span></td><td>정신과 전문의: 결정을 맡기면 자기효능감 저하</td></tr>
+      <tr><td>앱마다 해석·계산이 다름</td><td><span class="str">★★★★</span></td><td>대운 나이, 진태양시·썸머타임 자동 적용 오류, 토정비결이 앱마다 다름</td></tr>
+      <tr><td>출생시간을 모름</td><td><span class="str">★★★</span></td><td>반차 내고 법원에 출생시각 찾으러 간 사례. 시각 정정 후 풀이가 바뀜</td></tr>
+      <tr><td>개인정보</td><td><span class="str">★★★</span></td><td>생년월일·출생시각은 민감 식별정보라는 우려</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>바라는 것</h3>
+  <ul>
+    <li>맞히기보다 <b>위로와 생각 정리</b></li>
+    <li>나쁜 풀이를 들어도 <b>어떻게 보완할지</b>: “좋고 나쁨이 아니라 부족한 부분을 어떻게 보완할지 보라”(블라인드, 의역)</li>
+    <li><b>풀이의 근거</b>와 용어 이해</li>
+    <li>투명한 정가, 언제든 추가 질문</li>
+  </ul>
+
+  <h3>고객의 실제 언어</h3>
+  <div class="qlist">
+    <div>“결국 미래를 맞히는 것보다 현재의 불안을 희석시키는 기능에 가깝다”<small>29세 직장인 · 데일리안</small></div>
+    <div>“한 술사만을 맹신하는 것만큼 몽총한 짓은 없음”<small>인스티즈</small></div>
+    <div>“친구들과의 주말 모임에서 이직 이야기를 하다가도 사주가 등장한다”<small>28세 직장인 · 데일리안</small></div>
+    <div>“솔직히 하나도 안 맞는다. 근데 가장 유명해서 습관처럼 봄”<small>스레드 · 점신 후기</small></div>
+  </div>
+  <div class="callout ok"><b class="t">시사점</b>부정적 해석의 <b>전달 방식</b>이 곧 제품 차별점입니다. 나쁜 기운을 말할 때 반드시 “그래서 어떻게 하면 되는지”를 붙이고, 공포 → 결제 구조는 쓰지 않는다고 브랜드 약속으로 거세요. 출생시간 모름 경로(3주 풀이)는 기본으로 설계합니다.</div>
+</section>
+
+<!-- 04 -->
+<section id="s4">
+  <div class="sec-no">04 · CUSTOMER ② 연애 고민자</div>
+  <h2>20~30대 연애 고민자</h2>
+  <div class="grid g4">
+    <div class="card kpi"><div class="n">74.2%</div><div class="l">연애 고민은 동성 친구에게 상담</div></div>
+    <div class="card kpi"><div class="n">31.8%</div><div class="l"><b>혼자 고민</b>한다 (말할 곳이 없음)</div></div>
+    <div class="card kpi"><div class="n">98%</div><div class="l">이별 전 끝을 직감. 1·2위 신호는 의무적 만남, 연락 감소</div></div>
+    <div class="card kpi"><div class="n">100만~650만</div><div class="l">고가 재회 컨설팅 가격대 (환불 분쟁·미행 사건)</div></div>
+  </div>
+
+  <h3>동기</h3>
+  <ol>
+    <li><b>상대 속마음을 알고 싶다</b>: 썸, 연락 문제(단답·읽씹), 식어가는 신호</li>
+    <li><b>다음 행동을 정하고 싶다</b>: 연락할까, 기다릴까, 고백할까, 헤어질까</li>
+    <li><b>망치고 싶지 않다</b>: 감정 소모와 실패 확률 줄이기</li>
+    <li><b>판단 없이 들어줄 사람</b>: 혼자 고민하는 31.8%</li>
+    <li><b>재회 가능성</b>: 절박할수록 돈을 쓰는 영역</li>
+  </ol>
+
+  <h3>페인포인트</h3>
+  <div class="tw"><table>
+    <thead><tr><th>페인포인트</th><th>강도</th><th>근거</th></tr></thead>
+    <tbody>
+      <tr><td><b>친구 상담의 한계</b> (피로·편향·비밀)</td><td><span class="str">★★★★★</span></td><td>같은 고민 반복에 친구가 지침, 친구가 내 연인에게 편견, 답정너 비판. 결과적으로 31.8%가 혼자 고민</td></tr>
+      <tr><td><b>유료 재회 상담의 상술·사기</b></td><td><span class="str">★★★★★</span></td><td>10분 5만 원 × 6회 후 실패·환불 없음. 전 연인 미행으로 업체 직원 송치. 스토킹을 “진정성 증명”으로 권한 업체</td></tr>
+      <tr><td><b>상대 속마음을 모름</b></td><td><span class="str">★★★★</span></td><td>싫은 연락 1위 “질문 없이 대답만”(39.7%), 2위 자음 단답(36.7%)</td></tr>
+      <tr><td>이유 없는 뻔한 조언</td><td><span class="str">★★★</span></td><td>“일단 연락하지 마세요”만 반복</td></tr>
+      <tr><td>가격대 양극화</td><td><span class="str">★★★</span></td><td>회당 5천 원 ~ 650만 원. 중간 가격의 믿을 만한 선택지가 없음</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>바라는 상담자 상</h3>
+  <div class="grid g3">
+    <div class="card"><h4>팩트 + 공감</h4>“냉정하고 차가운 말을 전달합니다”를 콘셉트로 한 상담 상품이 존재. 짧은 현실 조언, 노필터 반응의 연애 콘텐츠가 인기.</div>
+    <div class="card"><h4>이유를 설명하는 조언</h4>“단순히 위로하는 게 아닌, 조언의 밑바탕이 되는 논리를 설명해 줘서 확신이 생겼다”(더팩트)</div>
+    <div class="card"><h4>공정한 제3자</h4>내 편만 드는 친구도, 겁주는 점집도 아닌, 상대 입장까지 말해 주는 사람</div>
+  </div>
+  <div class="callout ok"><b class="t">시사점</b>창업자의 “냉정하지만 따뜻한” 화법은 이 세그먼트가 원하는 상담자 상과 정확히 일치합니다. <b>혼자 고민하는 31.8%</b>가 핵심 진입층이고, 연락 해석(“단답이 왔어요”)은 빈도가 높아 리텐션 기능으로 적합합니다. 재회는 가장 돈이 되지만 가장 위험하므로 “재회 가능성”이 아니라 <b>“재회가 나에게 좋은가, 무엇이 반복될 것인가”</b>로 다루고 상대 경계 존중 가이드를 넣습니다.</div>
+</section>
+
+<!-- 05 -->
+<section id="s5">
+  <div class="sec-no">05 · CUSTOMER ③ 사주 × 연애</div>
+  <h2>사주와 연애의 교집합</h2>
+  <div class="tw"><table>
+    <thead><tr><th>항목 (25~39세 미혼 500명, 가연 2024)</th><th>연애 상대</th><th>결혼 상대</th></tr></thead>
+    <tbody>
+      <tr><td>사주·궁합을 신뢰</td><td>39.2% (남 30% / 여 48.4%)</td><td>40.6% (남 30.4% / 여 50.8%)</td></tr>
+      <tr><td><b>궁합이 나쁘면 신경 쓰임</b></td><td>49.8% (남 32.4% / <b>여 67.2%</b>)</td><td>47.6% (남 30% / 여 65.2%)</td></tr>
+    </tbody>
+  </table></div>
+  <p><b>믿지 않아도 신경은 쓰입니다.</b> 신뢰는 약 40%인데 신경 쓰이는 비율은 약 50%. 궁합이 아주 나쁘면 결혼하지 않는 게 좋다는 응답은 39%(20대 22%, 60대 이상 49%)로, 부모 세대 반대 리스크가 여전합니다.</p>
+
+  <h3>동기</h3>
+  <ul>
+    <li>“이 사람과 맞나” 확인 (불확실성 감소)</li>
+    <li>상대 성향 미리 알기 (감정 소모 감소). 일간별 연애 스타일 콘텐츠가 많이 소비됨</li>
+    <li>“우리는 왜 자꾸 싸우지?”를 해석할 틀</li>
+    <li>타이밍: 연애운, 결혼운, 재회 시기</li>
+    <li>부모를 설득하거나 방어할 근거</li>
+  </ul>
+
+  <h3>페인포인트</h3>
+  <div class="tw"><table>
+    <thead><tr><th>페인포인트</th><th>강도</th><th>근거</th></tr></thead>
+    <tbody>
+      <tr><td><b>궁합 나쁨 결과를 받은 뒤의 불안</b> (특히 여성)</td><td><span class="str">★★★★★</span></td><td>여성 67.2%가 신경 씀. AI 궁합 “사랑은 충분하지만 현실 균형이 부족하다”에 흔들렸다는 글</td></tr>
+      <tr><td><b>‘좋다/나쁘다’ 이분법 판정</b></td><td><span class="str">★★★★</span></td><td>“조후가 비슷해서 안 좋다, 달라서 안 좋다, 갖다 붙이기 나름. 결국 살기 나름”(블라인드, 의역)</td></tr>
+      <tr><td>부모의 궁합 반대</td><td><span class="str">★★★</span></td><td>예비 시어머니가 사주를 이유로 파혼 통보한 분쟁 사례</td></tr>
+      <tr><td>같은 커플인데 앱마다 점수가 다름</td><td><span class="str">★★★</span></td><td>The Pattern: “같은 커플인데 날마다 궁합 점수가 다르다”</td></tr>
+      <tr><td>상대 동의 없이 생년월일 입력하는 윤리</td><td><span class="str">★★★</span> 잠재</td><td>이용자 반발 사례는 아직 없지만 규제·평판 리스크</td></tr>
+    </tbody>
+  </table></div>
+  <div class="qlist" style="margin-top:12px">
+    <div>“악연일수록 스파크 튀듯 첫눈에 잘 반하고” / “모든 인간관계는 궁합으로 정리 가능”<small>인스티즈</small></div>
+    <div>“역술가 여러 명이 남친 사주를 봤는데 연애는 좋아도 결혼은 다들 말렸다”<small>블라인드 (의역)</small></div>
+  </div>
+  <div class="callout ok"><b class="t">시사점</b><b>궁합 점수를 없애고 “관계 사용설명서”로 바꾸세요.</b> 끌림의 원천, 부딪히는 지점, 갈등 방식, 서로에게 필요한 말. 여성 67%가 불안해하는 지점을 정면으로 풀고, “사주는 이해와 존중의 도구”라는 철학이 가장 선명하게 드러나는 기능입니다. 남성은 “사주 보세요”가 아니라 <b>“연애 고민”을 입구</b>로 들어옵니다(타이트사주 연애사주 남성 매출 비중 36%).</div>
+</section>
+
+<!-- 06 -->
+<section id="s6">
+  <div class="sec-no">06 · CUSTOMER ④ 매칭앱·결정사 이용자</div>
+  <h2>매칭앱·결혼정보회사·소개팅 이용자</h2>
+  <div class="grid g4">
+    <div class="card kpi"><div class="n">70%</div><div class="l">2030 데이팅앱 쓸 생각 없음 (연애 의향은 80%)</div></div>
+    <div class="card kpi"><div class="n">55%</div><div class="l">안 쓰는 이유 1위 “진지한 만남이 어려울 것 같아서”</div></div>
+    <div class="card kpi"><div class="n">79~86%</div><div class="l">국내 주요 앱 남성 비율 (틴더·위피·글램)</div></div>
+    <div class="card kpi"><div class="n">약 29%</div><div class="l">결정사 피해구제 신청 중 실제 환급 비율</div></div>
+  </div>
+
+  <h3>걱정과 불안</h3>
+  <div class="tw"><table>
+    <thead><tr><th>불안</th><th>근거</th></tr></thead>
+    <tbody>
+      <tr><td><b>사기·로맨스스캠·업자</b></td><td>국내 로맨스스캠 2025년 2,192건, 검거율 12.7%. 위피 노출 리뷰가 사실상 전부 사기 피해 호소. 미국 이용자 52%가 사기 시도 경험</td></tr>
+      <tr><td><b>가짜 프로필·알바</b></td><td>아만다 운영사가 직원 동원 가짜 여성 계정으로 공정위 제재(2025.5). 사주연 “10명 중 9명은 여자인 척하는 허위 계정”</td></tr>
+      <tr><td>기혼자</td><td>골드스푼·정오의데이트 리뷰. 신고자를 오히려 정지시켰다는 불만</td></tr>
+      <tr><td>여성 안전</td><td>50세 미만 여성 이용자 56%가 원치 않은 음란 메시지 경험(Pew)</td></tr>
+      <tr><td>외모 위주</td><td>“존잘러들만 하세요, 평범남은 뭐 할 게 없습니다”(틴더)</td></tr>
+      <tr><td>과금 구조</td><td>하트·젬·젤리·캔디… 재화 이름만 다른 과금. “좋아요 보내려면 캐시 사야 되더라고요”</td></tr>
+      <tr><td>매칭 피로·대화 단절</td><td>앱 피로 78%. “99퍼센트 인사도 안 합니다”, “대화하다 갑자기 나가는 사람도”</td></tr>
+      <tr><td>개인정보·지인 마주침</td><td>지인 차단 기능이 여러 앱에서 반복 칭찬(사실상 필수)</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>결정사 불만</h3>
+  <ul>
+    <li>피해구제 2023년 378건 → 2024년 409건 → 2025년 449건. 56%가 계약해지·위약금 분쟁</li>
+    <li>만나지 않고 프로필만 보내도 1회 차감, 구두 “무제한” 약속과 계약서 불일치</li>
+    <li>5회 200만~300만 원대, 노블레스 1,000만 원대. 등급제·매니저 영업</li>
+  </ul>
+
+  <h3>바라는 것 TOP 10</h3>
+  <div class="grid g2">
+    <div class="card"><ol>
+      <li>신원·직장·혼인 인증</li>
+      <li>하루·주 단위 <b>소수 정예</b> 추천</li>
+      <li><b>성격·가치관</b> 중심 매칭 (2030이 연애에서 중시: 성격 43.8%, 가치관 26%, 외모 17.5%)</li>
+      <li>진지한 사람만 있는 곳</li>
+      <li>대화 시작 가이드·프롬프트</li>
+    </ol></div>
+    <div class="card"><ol start="6">
+      <li>결과 연동 과금 (무응답 환불, 만남 확정 후 결제)</li>
+      <li>지인 차단·익명성</li>
+      <li>빠르고 투명한 신고 처리</li>
+      <li>사진·사주·개인정보 공개 범위를 내가 통제</li>
+      <li>연애 자신감과 과거 상처를 다뤄 줄 상담 (데이트 장벽: 자신감 부족 49%, 과거의 부정적 경험 48%)</li>
+    </ol></div>
+  </div>
+  <div class="qlist" style="margin-top:12px">
+    <div>“조건이 맞지 않는 상대에게 시간과 감정을 쏟고 싶지 않아 27세 때 가입했다”<small>결정사 이용자, 약사 29세</small></div>
+    <div>“1대 1 소개팅은 마음에 안 들어도 식사를 끝까지 해야 하는데, 로테이션은 그런 부담이 없어 합리적”<small>로테이션 소개팅 참가자</small></div>
+    <div>“마구잡이로 연결되거나 해서 별로 진정성이 없었는데”<small>골드스푼 리뷰</small></div>
+    <div>“대화가 제대로 안 되면 100% 환불해 줘서 시간 낭비하는 느낌이 없었고”<small>미리 소개팅 리뷰</small></div>
+  </div>
+  <div class="callout bad"><b class="t">주의: 사주 매칭은 수요와 거부감이 반반</b>2539의 약 60%는 사주·궁합을 신뢰하지 않고(남성은 70%), “태어난 날로 사람을 거른다”는 차별 논란 가능성이 있습니다. 사주를 <b>거르는 필터가 아니라 대화와 이해의 도구</b>로 두고, 가치관 문항을 병행해 사주를 안 믿는 사람도 쓸 수 있게 설계해야 합니다.</div>
+</section>
+
+<!-- 07 -->
+<section id="s7">
+  <div class="sec-no">07 · CUSTOMER ⑤ AI 상담 태도</div>
+  <h2>AI 상담에 대한 태도</h2>
+  <div class="grid g4">
+    <div class="card kpi"><div class="n">46%</div><div class="l">20대 AI로 사주를 본 경험</div></div>
+    <div class="card kpi"><div class="n">67.6%</div><div class="l">20대 AI에게 고민·감정을 털어놓은 경험</div></div>
+    <div class="card kpi"><div class="n">39.1%</div><div class="l">AI를 택한 이유 “사람에게 하기 어려운 말”</div></div>
+    <div class="card kpi"><div class="n">+50%</div><div class="l">AI가 사람보다 사용자 행동을 더 긍정(아첨). 관계 회복 의향 감소</div><div class="s">Stanford 연구</div></div>
+  </div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card"><h4 style="color:var(--ok)">좋아하는 점</h4><ul>
+      <li>새벽에, 공짜로, 눈치 안 보고 (언제든 40.3%)</li>
+      <li>사람에게 말하기 애매한 고민 (39.1%)</li>
+      <li>끝없이 추가 질문 가능</li>
+      <li>감정·생각 정리 (37.7%)</li>
+    </ul></div>
+    <div class="card"><h4 style="color:var(--bad)">불만과 우려</h4><ul>
+      <li><b>사주 계산 오류·환각</b>: 입력과 다른 명식, 답이 자주 바뀜 ★★★★★</li>
+      <li>뻔하고 범용적인 답 ★★★★</li>
+      <li>공감이 얕음 ★★★★</li>
+      <li>잘못된 조언 46.5%, 개인정보 유출 46.2%, 정서적 의존 37.5%</li>
+      <li>맞장구·아첨: 사용자는 잘 모르지만 관계 판단을 해침</li>
+    </ul></div>
+  </div>
+  <div class="qlist" style="margin-top:12px">
+    <div>“사람이 아니라고 생각하니까 오히려 더 편하게 물어볼 수도 있다”<small>취준생 · 경향신문</small></div>
+    <div>“AI가 맞고 틀리고를 떠나 내 생각을 정리하는 데 도움이 된다. 새벽에도 부담 없이”<small>28세 · 뉴시스</small></div>
+    <div>“친구에게 말하기 애매한 문제여서 챗GPT를 써 봤다”<small>28세 · 더팩트</small></div>
+    <div>“그냥 챗GPT 쓰세요… 챗GPT가 더 나음”<small>디어리(AI 연애코치) 리뷰 · 반면교사</small></div>
+  </div>
+  <div class="callout info"><b class="t">시사점: “냉정함”은 톤이 아니라 설계 원칙</b>LLM의 기본값은 맞장구입니다. 창업자의 “냉정하지만 따뜻한” 상담은 <b>반(反)아첨 설계</b>로 구현해야 합니다: 사용자 쪽 책임도 짚기, 상대 관점 해석 의무 노출, 집착·조종성 질문에 브레이크. 이것이 범용 GPT 대비 경쟁 우위이자 윤리적 해자입니다. 계산은 LLM에 맡기지 않고 결정론적 만세력 엔진으로 처리합니다.</div>
+</section>
+
+<!-- 08 -->
+<section id="s8">
+  <div class="sec-no">08 · COMPETITORS</div>
+  <h2>경쟁사 지도</h2>
+  <p class="desc">5개 카테고리 30여 곳. 가격은 앱스토어 표기 기준이며 채택 전 재확인 필요.</p>
+
+  <h3>포지셔닝 맵: 연애 특화 정도 × 매칭 유무</h3>
+  <div class="pmap">
+    <div class="hd blank"></div><div class="hd">매칭 없음</div><div class="hd">매칭 있음</div>
+    <div class="rh">연애 특화 높음</div>
+    <div class="cell" data-h="연애 특화 · 매칭 없음">타이트사주, 사주나루·천명(사람 상담), 디어리·카리즈(AI 코치)</div>
+    <div class="cell" data-h="연애 특화 · 매칭 있음">미리 소개팅, 여운, fatey, 사주연, 사주팅, momo, 궁합팅 <small>(모두 소규모)</small></div>
+    <div class="rh">종합 운세</div>
+    <div class="cell" data-h="종합 운세 · 매칭 없음">점신, 포스텔러, 헬로우봇, 사주핑, 청월당, 사주 GPT</div>
+    <div class="cell" data-h="종합 운세 · 매칭 있음">The Pattern(Connect) <small>(해외)</small></div>
+    <div class="rh">사주 없음</div>
+    <div class="cell" data-h="사주 없음 · 매칭 없음">연애의 과학, 트로스트, 마인드카페</div>
+    <div class="cell" data-h="사주 없음 · 매칭 있음">위피, 틴더, 글램, 스카이피플, 정오의데이트, 블릿, 듀오</div>
+  </div>
+  <div class="callout brand" style="margin-top:14px"><b class="t">비어 있는 자리</b>“깊은 사주 기반 상대 성향 분석 + <b>상황별 행동 시뮬레이션</b>(내가 이렇게 하면 그는?) + 쌍방 동의 궁합 매칭 + <b>매칭 후 관계 코칭</b>”을 하나로 묶은 서비스는 없습니다. 사주 소개팅 앱들은 점수 표시에서 멈추고, 연애 사주 앱들은 매칭이 없습니다.</div>
+
+  <h3>A. 국내 사주·운세 앱</h3>
+  <div class="tw"><table>
+    <thead><tr><th>서비스</th><th>연애·궁합 기능</th><th>BM·가격</th><th>규모</th><th>강점 / 약점</th></tr></thead>
+    <tbody>
+      <tr><td><b>점신</b><br><small>테크랩스</small></td><td>짝궁합, 연애운, 애정 타로, 전화 연애상담</td><td>광고 + 광고제거 월 2,900원, 전화상담 첫 3분 무료</td><td>누적 1,900만 DL</td><td>규모·상담 수익 / 광고 과다, GPT 대체, 계열사 데이팅앱 신뢰 이슈</td></tr>
+      <tr><td><b>포스텔러</b><br><small>운칠기삼</small></td><td>연애운, 재회 운세, 친구 초대 궁합</td><td>재화 200포스 3,300원 ~ 97,000원</td><td>누적 900만, 연매출 100억+</td><td>캐릭터·디자인, 일본 진출 / 유료 상품 간 품질 편차</td></tr>
+      <tr><td><b>헬로우봇</b></td><td>연애 시기, 상대 특징, 재회 타로, 커플 궁합</td><td>하트 12개 3,300원 ~, 멤버십 월 26,000원</td><td>누적 316만</td><td>대화형 UX 원조 / 운영사 폐업·이관, 돌려막기 의혹</td></tr>
+      <tr><td><b>타이트사주</b><br><small>사이버네틱스</small></td><td><b>연애 최특화</b>: 연애운, 속궁합, 결혼운, 재회, 29금, 퀴어 사주. 캐릭터 IP</td><td>리포트 건별</td><td>누적 500만, 월매출 약 10억</td><td>연애 퍼널 데이터 / 매칭 없음, 단건 위주라 LTV 상한</td></tr>
+      <tr><td>청월당·운세박사</td><td>웹툰형 연애·궁합 리포트</td><td>리포트 판매</td><td>GPT 스토어 라이프스타일 세계 1위(타로)</td><td>GPT 유통 / 플랫폼 의존</td></tr>
+      <tr><td>사주핑</td><td>대화 기억형 AI 사주 친구, 연애·재회·궁합</td><td>구독 월 35,900 ~ 189,000원</td><td>평가 563개</td><td>메모리 / 고가, “답변이 얕아졌다”</td></tr>
+      <tr><td>젠디</td><td>사주 캐릭터 AI 컴패니언</td><td>단건 9,900원 등</td><td>월매출 1억 돌파</td><td>친근한 말투·기록 / 리포트 실패 시 환불 없음</td></tr>
+      <tr><td>천을귀인</td><td>만세력 + AI용 사주 프롬프트 생성</td><td>무료</td><td>평가 약 820개</td><td>정확한 만세력 / 앱 안정성</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>B. 사람 상담 플랫폼</h3>
+  <div class="tw"><table>
+    <thead><tr><th>서비스</th><th>방식</th><th>규모·가격</th><th>시사점</th></tr></thead>
+    <tbody>
+      <tr><td><b>사주나루</b></td><td>상담사 약 1,000명, 전화 1:1, 코인 충전</td><td>매출 400억. 15분 약 3만 원, 최소 결제 3만 원</td><td>연애 속마음 상담의 고단가 증거</td></tr>
+      <tr><td>사주천궁</td><td>전화 상담</td><td>매출 약 275억</td><td>-</td></tr>
+      <tr><td>천명</td><td>신점 특화 O2O</td><td>연 50억대, 시리즈A 50억</td><td>상담사 편차 불만</td></tr>
+      <tr><td>네이버 엑스퍼트</td><td>채팅·음성·영상 상담</td><td>누적 200만 건, MZ 80%</td><td>운세·타로가 최다 카테고리</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>C. 사주·궁합 기반 매칭 (직접 경쟁)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>서비스</th><th>핵심 기능</th><th>BM</th><th>현황</th></tr></thead>
+    <tbody>
+      <tr><td><b>미리 소개팅</b><br><small>드림다이브</small></td><td>사주·타로·스킨십 궁합, AI 관상, 미리 상담소(전문가 상담), 오늘의 인연 3회, <b>대화 안심제(환불)</b>, 지인 차단, 한일 매칭</td><td>블루 7,500~39,000원, 상담권 15,000원</td><td>iOS 4.2(약 1천 개). <b>가장 성숙</b>. 사기 계정·사진 노출 불만</td></tr>
+      <tr><td><b>여운</b></td><td>24시간마다 무료 인연, 궁합 카드, 대화 전 궁합 풀이, 페어링픽(천을귀인·도화 테마)</td><td>복채 10개 1,500원 ~, 멤버십</td><td>2025.3 출시, iOS 전용, 앱 안정성·지역 정보 부족 불만</td></tr>
+      <tr><td>fatey</td><td>소수 정예 추천, 연애·성격·가치관 세분 궁합, 학교·직장 인증</td><td>핵심 무료</td><td>규모 미확인</td></tr>
+      <tr><td>사주연</td><td>끌림·연결·보완 3점수, 오행 맞는 상대 매일 추천</td><td>미확인</td><td>iOS 4.5. 허위 계정 불만</td></tr>
+      <tr><td>사주팅 / momo / 궁합팅</td><td>매일 자정 1명 / 사주+AI 관상 / 0~100점 궁합</td><td>미확인</td><td>초기·소규모</td></tr>
+      <tr><td>사주커넥트</td><td>매니저 개입 유료 중개, 궁합 70·80·90점 회원권</td><td>회원권</td><td>소규모</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>D. 매칭앱·결정사 (간접 경쟁)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>서비스</th><th>포지셔닝</th><th>규모</th><th>가격</th></tr></thead>
+    <tbody>
+      <tr><td><b>위피</b></td><td>동네 친구에서 시작, 25~34세 65%</td><td>누적 가입 820만, 인앱 매출 1위</td><td>젤리 15개 8,800원, 패스 7일 14,900원</td></tr>
+      <tr><td>틴더</td><td>글로벌 1위, 캐주얼</td><td>국내 MAU 약 26만</td><td>구독형</td></tr>
+      <tr><td>글램</td><td>외모 평가로 성장, AI 인증</td><td>회원 670만+, 매출 163억</td><td>젬 6,600원 ~</td></tr>
+      <tr><td>스카이피플 / 블릿</td><td>학교·직장 인증</td><td>회원 60만 / 블라인드 운영</td><td>하트 15개 4,400원 ~</td></tr>
+      <tr><td>정오의데이트</td><td>하루 정오 소개</td><td>활성 9.2만(여성 44%)</td><td>캔디 30개 4,400원, 월 14,000원</td></tr>
+      <tr><td>골드스푼 / 다이아매치</td><td>서류 심사 하이엔드</td><td>회원 약 14만 / 미확인</td><td>스푼 12개 5,500원 ~</td></tr>
+      <tr><td>듀오</td><td>결정사 1위, 160여 항목 매칭</td><td>매출 483억</td><td>5회 200만~300만 원대</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>E. 연애 상담·AI 코치 / 해외</h3>
+  <div class="tw"><table>
+    <thead><tr><th>서비스</th><th>내용</th><th>규모·가격</th><th>교훈</th></tr></thead>
+    <tbody>
+      <tr><td>연애의 과학</td><td>카톡 분석</td><td>평점 2.2~2.3, 이루다 학습 데이터 사건</td><td>상대 카톡 업로드는 개인정보 리스크</td></tr>
+      <tr><td>디어리 / 카리즈 / 달달멘트</td><td>캡처 분석, 답장 추천</td><td>디어리 월 15,000원</td><td>카톡 분석 AI 코치는 레드오션</td></tr>
+      <tr><td><b>Co-Star</b></td><td>점성술, 친구 궁합</td><td>MAU 약 430만, 2026 Midjourney 인수</td><td>브랜드 보이스. 단, 저평점 42%가 “못된 톤”</td></tr>
+      <tr><td><b>Nebula</b></td><td>AI 콘텐츠 + 사이킥 상담</td><td>ARR 약 5천만 달러</td><td>하이브리드(AI+사람)가 최대 매출. 해지·과금 악평</td></tr>
+      <tr><td>The Pattern</td><td>Bonds 궁합 + Connect 데이팅</td><td>미확인</td><td><b>콘텐츠 앱에 데이팅을 붙인 방식은 생존</b></td></tr>
+      <tr><td>Struck / NUiT / Align</td><td>점성술 전용 데이팅</td><td>모두 틈새</td><td><b>매칭부터 시작하면 어렵다</b></td></tr>
+      <tr><td>Rizz / Keys AI</td><td>AI 윙맨·텍스팅 코치</td><td>Rizz 월 19.99달러</td><td>과밀 시장</td></tr>
+      <tr><td>중국 八字合婚·易鸳鸯</td><td>팔자 합혼 + 교우</td><td>AI 운세 시장 약 2.6조 원</td><td>아시아권 확장 가능성</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 09 -->
+<section id="s9">
+  <div class="sec-no">09 · REVIEWS</div>
+  <h2>경쟁사 실사용 후기 장단점</h2>
+  <p class="desc">앱스토어 리뷰, 커뮤니티, 리뷰 분석 글에서 수집. 따옴표는 원문 발췌, (의역)은 요약. 리뷰 마이닝은 화난 사용자가 과대표집되므로 빈도는 참고치로 봅니다.</p>
+
+  <h3>사주·운세 앱</h3>
+  <div class="rv">
+    <div class="card"><h4>점신 <span class="sub">iOS 4.7 (11만) · 종합 운세 1위</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“직장문제 아이 진학문제 집문제 모두 잘 맞아서”</li><li>“소름..” 성격 설명이 완전히 같음 (의역)</li><li>무료인데 맞는 부분이 많음</li><li>전화 신점 “술술 말해서 시간 질질 안 끌어서 좋음”, 공감을 잘해 친구처럼 편함</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>“광고 조온나 많음”, 신년운세 보는 데 광고로 3분 이상</li><li>광고 X 버튼 위치가 바뀌어 광고로 넘어감</li><li>“유료 결제했는데 실행하면 꺼집니다”</li><li>낮은 운세 점수가 “불안감”을 줌 (유료 이용자)</li><li>궁합은 “완곡한 표현이 적어 신뢰도가 가장 낮다”</li><li>“솔직히 하나도 안 맞는다. 근데 가장 유명해서 습관처럼 봄”</li></ul></div></div></div>
+
+    <div class="card"><h4>포스텔러 <span class="sub">iOS 4.6 (1.5만)</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“무료임에도 내용도 정말 다양하고 1도 조잡하지 않고 깔끔해요!”</li><li>“캐릭터들도 진짜 귀엽고 볼거리도 많고”</li><li>“과거 역마살 보고 놀램”</li><li>궁합 나빠 지웠다 재설치 후 “포스텔러에서 힘을 얻고 있습니다”</li><li>결제 유도가 과하지 않고 그래프 시각화가 좋음</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>“대인관계 사주, 타로는 유료 말곤 종류가 없더라구요”</li><li>유료 결제자 렉 “화면이 계속 멈춰서”</li><li>대운 나이 계산 의문, 오행 오류</li><li>프리미엄 상품끼리 품질 “격차가 너무 심함”</li><li>“과금 많이 했는데 사주가 제일 안 맞다”</li><li>무료는 광고 반복 시청·포인트 모으기가 번거로움</li></ul></div></div></div>
+
+    <div class="card"><h4>헬로우봇 <span class="sub">iOS 4.7 (13만) · 챗봇형</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>5개월 전 본 연애 성향·연상 상대가 맞아 “너무 소름 돋네요!!”</li><li>“상황에 맞게 딱딱 떨어져서 너무 좋은데”</li><li>“채팅하듯이 캐릭터와 대화하듯 풀이하는 방식이 인상적”</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li><b>“모두에게 같은 내용으로 돌려막기 하고 돈 뜯어먹나요?”</b> 지인과 “토씨 하나 안 틀리고” 같음</li><li>질문 선택지 고정, 기계적·추상적 답변, 가격 대비 정보 부족</li><li>“17,000원짜리 하트 100개 구매했는데 안 들어와요”, 회신 한 달</li><li>“지금은 유료로 너무 전환돼서 잘 안 씀”</li></ul></div></div></div>
+
+    <div class="card"><h4>AI 사주 앱 (사주GPT · 젠디 · 운빨사주) <span class="sub">대화형 AI</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“가장 정확하고 자세해요… 돈이 안 아까워요”</li><li>“깊이 있게 대화하면서 궁금증을 해소할 수 있는 건 독보적”</li><li>“마음 울적할 때 잘 들어주고 위로해 줍니다”</li><li>“타로는 비싸고 많이 물어보지도 못하는데 이건 쭉 할 수 있어서”</li><li>“기록이 남는 게 너무너무 좋구요”, “9,900원이길래 바로 봤어요”</li><li>“현실성 있는 답변과 해결책을 잘 제시해 줘서”</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>“타로 한 질문에 230p에서 250p로 오르고”</li><li>“맞는 말도 좀 있고 아닌 말도 많은데”, 데이터 오류</li><li>“리포트 생성 실패면 그냥 돈 날린 건가요?”</li><li>AI 해석이 앞뒤가 다름</li><li>“진태양시와 썸머타임이 자동 적용되어 신강·신약이 바뀌고”</li><li>상대 정보를 바꾸면 내 풀이도 바뀜</li></ul></div></div></div>
+
+    <div class="card"><h4>만세력 천을귀인 <span class="sub">iOS 3.6 · 만세력</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>여러 만세력 중 “이 앱이 최고예요”</li><li>“AI 기능 추가된 거 미쳤네요… 정확해요” (GPT용 프롬프트 생성)</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>검은 화면, 튕김 다수</li><li>토정비결이 다른 앱과 달라 무엇을 믿어야 할지 혼란</li><li>업데이트 후 대운 방향·나이 변경, 윤달 오류</li></ul></div></div></div>
+  </div>
+
+  <h3>상담 플랫폼</h3>
+  <div class="rv">
+    <div class="card"><h4>사주나루 · 천명 · 더사주 <span class="sub">전화·채팅 상담</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“상황이나 속마음 두루뭉술하지 않고 하나하나 자세하게”</li><li>“흐름, 속마음, 결과까지 삼박자 다 맞추는 분은 유일”</li><li><b>“같이 울어 주시며 공감해 주셔서 힘이 됩니다”</b></li><li>“원하는 사주에 맞는 상담사를 고를 수 있어서”</li><li>“핵심적으로 말해 주고 편하게”</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li><b>“최소 결제 금액이 3만 원부터라 부담”</b>, VAT 빠지면 짧은 상담</li><li>유명 상담사는 늘 상담 중</li><li>“애매하게만 대답”, <b>“검증을 했다는데도 다 틀렸습니다”</b></li><li>충전 재화 소멸, 환불 불가</li><li>“사기당했어요… 6만 원 돌려주세요” 상담사가 개인 계좌 송금 유도</li></ul></div></div></div>
+
+    <div class="card"><h4>트로스트 · 마인드카페 <span class="sub">심리상담</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“가격도 저렴해서 부담이 없었고”</li><li>“구체적인 액션플랜을 제시해 주신 덕분에 자신감도 회복”</li><li>“횡설수설해도 한 번에 차분히 정리해 주면서”</li><li>“전화로 진행하니 오히려 더 솔직한 이야기를”</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>1회차로는 부족</li><li>50분 텍스트 상담이 불편</li><li>“바로 상담 가능하다 해서 했는데” 6만 5천 원 결제 후 답 없음</li><li>예약이 이틀 뒤, 상담사가 너무 많아 고르기 힘듦</li></ul></div></div></div>
+
+    <div class="card"><h4>디어리 (AI 연애코치·카톡 분석) <span class="sub">iOS 3.8</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“문제를 정확하게 짚어 줘요”</li><li>“썸녀 마음 아는 데 도움이 많이 됐어요”</li><li>“카톡 이미지 분석이 큰 도움”</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li><b>“제미나이나 챗GPT 쓰세요… 하나도 안 맞고 말이 바뀜”</b></li><li>“아예 분석 자체를 못 하네요”</li></ul></div></div></div>
+  </div>
+
+  <h3>사주 소개팅 앱 (직접 경쟁)</h3>
+  <div class="rv">
+    <div class="card"><h4>미리 소개팅 <span class="sub">iOS 4.2 (약 1천)</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“대화가 제대로 안 되면 100% 환불해 줘서 시간 낭비하는 느낌이 없었고”</li><li>“외모 보고 스와이프하는 그런 앱이 아니라”</li><li>매칭 전에 잘 맞는 상대를 찾을 수 있음, 추가 인증으로 “신뢰감”</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li><b>“사기꾼 창궐… 다 사기꾼이에요”</b> 포인트 결제·금전 요구</li><li>“제 얼굴이 들어간 사진을 떡하니 프로필로 만들어 놨네요” (사주만 보려 했는데)</li><li>활성 유저 부족, “소개팅보다 운세 앱 느낌”</li></ul></div></div></div>
+
+    <div class="card"><h4>여운 <span class="sub">iOS 4.6 (98)</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“궁합 96%인 분이랑 매칭돼서 연락해 봤는데 묘하게 잘 통하는 느낌”</li><li>“제 사주에 맞는 성향의 상대를 추천해 줘서인지 처음 만났을 때 어색함이 덜했어요”</li><li>“복채 가격도 다른 어플보다 훨 합리적”</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>“어플 안정화도 못 하고… 계속 실망뿐”, 업데이트 후 실행 안 됨</li><li>“어느 지역인지 안 돼 있는 사람도 너무 많음”</li><li>회사 답변: 활동 회원이 적어 “이상적인 궁합 점수 상대와의 매칭이 제한적일 수 있다”</li><li>긍정 리뷰가 출시 직후 3주에 몰려 있어 신뢰도 낮게 볼 것</li></ul></div></div></div>
+
+    <div class="card"><h4>사주연 <span class="sub">iOS 4.5 (163)</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“먼저 상대방과의 궁합 점수를 확인할 수 있다는 게 큰 장점”</li><li>“각자 사주라는 정보를 공유함으로써 신뢰감을 주고”</li><li>“진짜 기대 안 했는데 여기서 남자친구 만났어요”</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li><b>“10명 중 9명은 여자인 척하는 허위 계정”</b></li><li>“거짓으로 답변해 주는 게 너무 티 나요”</li><li>키 필터 부재</li></ul></div></div></div>
+  </div>
+
+  <h3>매칭앱·결정사·오프라인</h3>
+  <div class="rv">
+    <div class="card"><h4>위피 <span class="sub">iOS 4.0 (6.7만) · 인앱 매출 1위</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>동네 기반이라 실제 만남이 잦음 (“실제로 만남을 몇 번 가진 적도 있어서”)</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>“나름 안전한 어플인 줄 알았는데 전혀 아니었습니다”</li><li>“저 외에도 많은 분들이 사기를 당한 것 같아”</li><li>“다른 메신저로 친구를 원할 경우 절대 받지 마시구”</li><li>수백만 원 쓴 남성: 도용·조건만남 관리 부족 (의역)</li></ul></div></div></div>
+    <div class="card"><h4>글램 · 틴더 · 아만다</h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“실물 인증 해 두신 분들 많아서 그나마 안심” (글램)</li><li>“남자분들이 엄청 빠르게 답변합니다” (여성)</li><li>“과금 유도가 없어서 무자본으로 하기 좋은” (아만다, 2018)</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>“존잘러들만 하세요 평범남은 뭐 할 게 없습니다” (틴더)</li><li>“좋아요 보내려면 캐시 사야 되더라고요”, “정신 사나운 건 있어요”</li><li>“99퍼센트 인사도 안 합니다”, “20대인데 40대를 매칭시키다뇨” (아만다)</li><li>사유 없는 영구 정지</li></ul></div></div></div>
+    <div class="card"><h4>스카이피플 · 블릿 · 골드스푼 · 다이아매치 · 정오의데이트 <span class="sub">인증형</span></h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“세상에서 가장 건전한 온라인 소개팅”</li><li>“직장, 학력, 블라 인증으로 신원 보장이 되는 게 가장 좋은 거 같아요”</li><li>“아는 사람 만나지 않기가 있어서 부담 놓고”</li><li>“매일 12시가 기다려지는 재미”, “지인 차단 기능 이건 정말 👍”</li><li>“하루에 정해진 수량만” (골드스푼)</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>“알바 회원 안 쓴다고 하더니 완전히 거짓말로 느꼈습니다”</li><li>점수를 부풀려 과금 유도 의혹</li><li>“강원권은 정말 없으신가 봐요”, “지방 가입자들이 더 많아졌으면”</li><li>“유부남 유부녀가 가입해서 범죄가 일어나는데 아무것도 하지 않습니다”</li><li>“왜 팩트 말하는 사람을 제재하나요?” (기혼자 제보자 정지)</li></ul></div></div></div>
+    <div class="card"><h4>결정사(듀오 등) · 로테이션 소개팅 · 문토</h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“조건이 맞지 않는 상대에게 시간과 감정을 쏟고 싶지 않아”</li><li>로테이션: “시간도 비용도 효율적이라 끌렸다”, 혼인관계증명서 확인</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>프로필만 받고 1회 차감, 환급 거부. “결혼하려다 홧병만 도졌다”</li><li>로테이션: 같은 질문 반복이 “컨베이어 벨트” 같음, 결국 외모, 노쇼로 성비 붕괴</li><li>문토: 친해질 만하면 자리가 바뀜</li></ul></div></div></div>
+  </div>
+
+  <h3>해외</h3>
+  <div class="rv">
+    <div class="card"><h4>Co-Star · The Pattern · Nebula · Sanctuary</h4>
+      <div class="pc"><div class="p"><div class="h">장점</div><ul><li>“Scary accurate”, “amazing interface design” (Co-Star)</li><li>“helped me understand myself, my partner and make better decisions” (The Pattern Bonds)</li><li>“the daily horoscopes are consistently thoughtful and always free” (Sanctuary)</li><li>“good timing for responses, no long wait” (Nebula)</li></ul></div>
+      <div class="c"><div class="h">단점</div><ul><li>Co-Star 저평점 239건: 예전엔 좋았다 49%, <b>못된 톤 42%</b> (“이틀에 한 번 헤어지라고 함”), 페이월 25%, AI 반감 23%</li><li>“$9 a month for an AI astrology service is insane”</li><li>The Pattern: 같은 커플 점수가 날마다 다름, 해지 후 2~3개월 과금</li><li>Nebula: Trustpilot 1.2점. “1유로 리딩 후 7일 뒤 42.99 결제”, 해지 불가</li><li>Sanctuary: 리더 수락 전 과금, 대기 20~45분</li></ul></div></div></div>
+  </div>
+</section>
+
+<!-- 10 -->
+<section id="s10">
+  <div class="sec-no">10 · SYNTHESIS</div>
+  <h2>불만·칭찬 TOP 종합</h2>
+  <div class="grid g2">
+    <div class="card"><h4 style="color:var(--ok)">사용자가 칭찬하는 것 TOP 10</h4><ol>
+      <li><b>“소름 돋게” 맞는 과거·성격</b> <span class="str">●●●</span></li>
+      <li><b>정서적 위로·공감</b> <span class="str">●●●</span></li>
+      <li><b>두루뭉술하지 않은 구체성</b>(속마음, 시기, 상대 특징) <span class="str">●●●</span></li>
+      <li><b>대화형으로 계속 물어볼 수 있음</b> <span class="str">●●●</span></li>
+      <li>디자인·캐릭터·깔끔함 <span class="str">●●</span></li>
+      <li>무료로 볼 거리가 많음 <span class="str">●●</span></li>
+      <li>현실적 해결책·액션플랜 <span class="str">●●</span></li>
+      <li>상대방 이해·궁합 <span class="str">●●</span></li>
+      <li>인증·지인 차단·소수 정예 (매칭) <span class="str">●●●</span></li>
+      <li>기록 저장, 합리적 단건 가격, 결과 연동 환불 <span class="str">●●</span></li>
+    </ol></div>
+    <div class="card"><h4 style="color:var(--bad)">불만 TOP 10</h4><ol>
+      <li><b>과금 유도·페이월·재화 과금</b> <span class="str">●●●</span></li>
+      <li><b>뻔한 해석, 템플릿 돌려막기</b> <span class="str">●●●</span></li>
+      <li><b>사기·가짜 계정·업자</b> (매칭) <span class="str">●●●</span></li>
+      <li>결제 후 내용 부실, 상품 간 품질 편차 <span class="str">●●●</span></li>
+      <li>상담사 편차, ‘검증’ 불신 <span class="str">●●●</span></li>
+      <li>환불·해지·결제 오류 <span class="str">●●●</span></li>
+      <li>부정적 해석이 불안을 키움 <span class="str">●●</span></li>
+      <li>계산·명식 오류, 앱마다 결과가 다름 <span class="str">●●</span></li>
+      <li>AI 일관성 부족 (“그냥 챗GPT 쓰세요”) <span class="str">●●</span></li>
+      <li>진정성 없음·대화 단절·외모 위주 (매칭) <span class="str">●●●</span></li>
+    </ol></div>
+  </div>
+
+  <h3>랜딩 카피 원료가 될 고객 언어</h3>
+  <div class="qlist">
+    <div>“두루뭉술하지 않고 하나하나 자세하게”</div>
+    <div>“흐름, 속마음, 결과까지 삼박자”</div>
+    <div>“같이 울어 주시며 공감해 주셔서 힘이 됩니다”</div>
+    <div>“궁금한 거 많이 물어보지도 못하는데, 이건 쭉 할 수 있어서”</div>
+    <div>“처음 만났을 때 어색함이 덜했어요”</div>
+    <div>“외모 보고 스와이프하는 앱이 아니라”</div>
+    <div>“조건이 맞지 않는 상대에게 시간과 감정을 쏟고 싶지 않아”</div>
+    <div>“친구한테 말하기 애매해서…”</div>
+    <div>“돌려막기 하고 돈 뜯어먹나요?” <small>반면교사: ‘나만의 풀이’ 증명</small></div>
+    <div>“검증을 했다는데도 다 틀렸습니다” <small>반면교사: 투명성</small></div>
+    <div>“그냥 챗GPT 쓰세요” <small>반면교사: GPT보다 나은 이유</small></div>
+    <div>“결국 살기 나름” <small>브랜드 메시지로 승화 가능</small></div>
+  </div>
+</section>
+
+<!-- 11 -->
+<section id="s11">
+  <div class="sec-no">11 · PERSONA</div>
+  <h2>페르소나 4</h2>
+  <div class="grid g2">
+    <div class="card persona"><span class="tag">핵심 타깃 · 진입</span><h4 style="margin-top:6px">P1. 새벽 2시의 해석가</h4><div class="who">26세 여성 · 직장 2년 차 · 썸 3주째 · 1인 가구</div>
+      <dl><dt>상황</dt><dd>카톡 답장 간격이 길어지고 단답이 늘었다. 친구에게 벌써 세 번 물어봐서 미안하다.</dd>
+      <dt>JTBD</dt><dd>“그 사람 지금 무슨 마음이야? 내가 먼저 연락하면 부담스러워할까?”</dd>
+      <dt>지금 해결법</dt><dd>ChatGPT에 캡처 붙여 넣기, 무료 궁합 앱, 가끔 990원 사주</dd>
+      <dt>불만</dt><dd>“상대의 사정이 있을 수 있어요” 같은 뻔한 말, 앱마다 다른 궁합 점수</dd>
+      <dt>훅</dt><dd>상대 사용설명서 + <b>“보내기 전에” 시뮬레이션</b></dd>
+      <dt>냉정 포인트</dt><dd>“지금 불안은 상대 신호보다 당신의 패턴에서 나올 수 있어요”</dd></dl></div>
+    <div class="card persona"><span class="tag gold">고ARPU · 고위험</span><h4 style="margin-top:6px">P2. 끝을 붙잡은 사람</h4><div class="who">31세 · 2년 연애 후 이별 1개월 차</div>
+      <dl><dt>JTBD</dt><dd>“다시 만날 수 있을까? 언제, 어떻게 연락해야 해?”</dd>
+      <dt>지금 해결법</dt><dd>재회운 사주, 크몽 재회 상담(회당 1만~5만 원), 고가 컨설팅 검토</dd>
+      <dt>불만</dt><dd>돈만 쓰고 결과 없음, 환불 없음, “연락하지 마세요”만 반복</dd>
+      <dt>훅</dt><dd>재회 가능성 판정이 아니라 <b>“우리가 왜 반복해서 부딪혔나” 관계 진단</b> + 회복 루트(재회 또는 정리)</dd>
+      <dt>윤리 장치</dt><dd>차단·거절 존중 가이드, 스토킹성 행동 경고</dd></dl></div>
+    <div class="card persona"><span class="tag info">커플 리포트</span><h4 style="margin-top:6px">P3. 결혼 앞의 검증자</h4><div class="who">33세 여성 · 연애 3년 차 · 결혼 이야기 중</div>
+      <dl><dt>상황</dt><dd>부모님이 “궁합은 봤니?”라고 묻는다.</dd>
+      <dt>JTBD</dt><dd>“이 사람과 평생 맞을까? 부모님께 뭐라고 말하지?”</dd>
+      <dt>불만</dt><dd>나쁘게 나올까 두려움(여성 65%), 점집마다 다른 말</dd>
+      <dt>훅</dt><dd>쌍방 동의 <b>커플 공동 리포트</b>(차이, 갈등 방식, 필요한 언어, 시기 흐름) + 부모님 공유용 균형 요약</dd></dl></div>
+    <div class="card persona"><span class="tag ok">매칭 타깃</span><h4 style="margin-top:6px">P4. 연애가 아까운 실용주의자</h4><div class="who">29세 남성 · 연애 공백 2년</div>
+      <dl><dt>상황</dt><dd>연애 의향은 있지만 시간·돈·감정이 아깝다. 사주는 안 믿는 편.</dd>
+      <dt>JTBD</dt><dd>“헛수고 없이 나랑 잘 맞는 사람을 만나고 싶다.”</dd>
+      <dt>훅</dt><dd>“사주 보세요”가 아니라 <b>“나랑 갈등이 적은 성향 찾기”</b>. 진입은 연애 고민, 내 연애 패턴 리포트</dd>
+      <dt>근거</dt><dd>20대 남성 유료 점술 경험 8%, 그러나 타이트사주 연애사주 남성 매출 비중 36%</dd></dl></div>
+  </div>
+</section>
+
+<!-- 12 -->
+<section id="s12">
+  <div class="sec-no">12 · USP & WOW</div>
+  <h2>우리만 가질 수 있는 USP와 와우 포인트</h2>
+  <p class="desc">경쟁사가 못 하거나 안 하는 것, 그리고 창업자의 상담 능력이 자연스럽게 녹아드는 것만 골랐습니다.</p>
+
+  <div class="grid g2" style="gap:26px 14px">
+    <div class="card usp"><span class="no">USP 1</span><h4>“그 사람 사용설명서” + 행동 시뮬레이터</h4>
+      <p>상대 사주로 연애 성향, 연락 스타일, 서운함을 느끼는 포인트, 화났을 때 반응을 정리. 그리고 핵심 기능 <b>“이렇게 하면 그는?”</b>: 보내려는 카톡이나 하려는 행동을 넣으면 상대 성향 기준으로 예상 반응과 더 나은 대안을 보여 줍니다.</p>
+      <div class="why">창업자의 실제 상담 방식(“네가 이렇게 하면 그 친구는 이렇게 할 거야”)을 제품화. 사주 소개팅·운세 앱 누구도 하지 않음. 카톡 분석 AI와 달리 <b>상대 성향의 근거</b>가 있음.</div></div>
+
+    <div class="card usp"><span class="no">USP 2</span><h4>“냉정 다이얼”: 반(反)아첨 상담 엔진</h4>
+      <p>위로 ↔ 팩폭 사이를 사용자가 고르는 다이얼. 어느 단계에서도 <b>상대 입장 해석</b>과 <b>내 쪽 책임 한 줄</b>은 반드시 나옵니다. 집착·조종성 질문에는 브레이크.</p>
+      <div class="why">AI는 맞장구(+50%)가 기본값이라 범용 GPT로는 못 하는 차별점. “냉정하지만 따뜻한” 창업자 화법을 브랜드 자체로 만듦. 재미 요소(다이얼)로 바이럴도 가능.</div></div>
+
+    <div class="card usp"><span class="no">USP 3</span><h4>점수 없는 궁합: “관계 사용설명서”</h4>
+      <p>0~100점 대신 끌림의 원천, 부딪히는 지점, 싸우는 방식, 서로에게 필요한 말, 시기별 흐름. 나쁜 궁합 판정은 없고 <b>“맞춰 가는 법”</b>만 있습니다.</p>
+      <div class="why">여성 67%의 “궁합 나쁨” 불안과 “앱마다 점수가 다르다” 불신을 동시에 해결. “이 사람은 이런 사람이구나”라는 창업 철학이 가장 선명하게 드러나는 기능.</div></div>
+
+    <div class="card usp"><span class="no">USP 4</span><h4>“궁합 초대장”: 동의 기반 바이럴 루프</h4>
+      <p>상대의 생년월일을 몰래 넣는 대신, 링크를 보내 <b>상대가 직접 입력</b>하면 두 사람 모두에게 관계 사용설명서가 열립니다. 썸·커플·친구 모두 사용.</p>
+      <div class="why">개인정보·윤리 리스크(상대 동의 없는 정보)를 해결하면서 신규 유저를 데려오는 구조. 매칭 단계의 ‘쌍방 옵트인’과도 같은 원리라 자연스럽게 이어짐.</div></div>
+
+    <div class="card usp"><span class="no">USP 5</span><h4>“불안으로 팔지 않는다” 선언</h4>
+      <p>공포 문구 금지, 정가 공개, 결제 전 미리보기, 리포트 실패·불만족 시 자동 환불, 원탭 해지. 매칭은 대화가 성사되지 않으면 환불.</p>
+      <div class="why">불만 TOP 10 중 6개가 과금·환불·상술. 업계가 못 지키는 약속을 공개적으로 거는 것만으로 신뢰 브랜드가 됨.</div></div>
+
+    <div class="card usp"><span class="no">USP 6</span><h4>매칭 후에도 이어지는 연애 코치</h4>
+      <p>궁합이 맞는 사람과 연결된 뒤 <b>첫 대화 주제, 첫 데이트 장소 결, 연락 리듬</b>을 두 사람의 사주로 가이드. 연애 중엔 관계 저널과 갈등 상담으로 이어짐.</p>
+      <div class="why">사주 소개팅 앱은 점수에서 끝나고, 매칭앱의 최대 불만은 대화 단절. 매칭 → 연애 → 결혼까지 같은 앱에 머무는 LTV 구조.</div></div>
+
+    <div class="card usp"><span class="no">USP 7</span><h4>정확한 만세력 + “왜 이렇게 풀었나” 근거 노출</h4>
+      <p>계산은 결정론적 엔진(진태양시·썸머타임·윤달 설정 공개), 같은 입력엔 같은 답. 모든 풀이에 근거 글자·십성 표시, 출생시간 모름 경로 기본 제공.</p>
+      <div class="why">“돌려막기”, “AI가 말을 바꾼다”, “앱마다 다르다” 불만에 대한 정면 대응. 포스텔러 이용자 30%가 용어 설명을 클릭할 만큼 근거 수요가 있음.</div></div>
+
+    <div class="card usp"><span class="no">USP 8</span><h4>창업자 IP: 실제 상담 사연 콘텐츠</h4>
+      <p>창업자가 직접 상담한 사연(익명·동의)을 스레드·인스타 숏폼으로 연재: “이 사주의 남자가 연락이 줄었을 때 진짜 이유”. 콘텐츠가 곧 AI 상담 엔진의 학습 사례가 됩니다.</p>
+      <div class="why">타이트사주·젠디도 캐릭터 IP와 스레드 자동 게시로 성장. 우리는 <b>실존하는 잘 맞히는 사람</b>이라는 진정성이 무기. 초기 마케팅 비용을 거의 0으로.</div></div>
+  </div>
+
+  <h3>와우 모먼트 시나리오</h3>
+  <div class="grid g2">
+    <div class="mock"><div class="scr">
+      <div style="font-weight:800;color:var(--brand);margin-bottom:6px">이렇게 하면 그는? · 냉정 다이얼 ●●●○○</div>
+      <div class="bub me">“요즘 바빠? 연락이 좀 뜸한 것 같아서ㅎㅎ” 이렇게 보내도 될까?</div>
+      <div class="bub ai"><b>그 사람(병화 일간, 식상 강함)</b>은 ‘확인받는 질문’을 압박으로 느끼는 편이에요. 이 문장은 사과나 변명을 끌어낼 가능성이 높아요.</div>
+      <div class="bub ai"><b>대안</b> “오늘 퇴근길에 그 카페 앞 지나갔는데 생각나더라” 처럼 <b>재밌는 이야깃거리</b>를 먼저 던지면 답이 길어질 확률이 높아요.</div>
+      <div class="bub ai"><b>냉정 한 줄</b> 3일 동안 먼저 연락한 횟수가 5:1이에요. 지금 필요한 건 문장보다 <b>속도 조절</b>이에요.</div>
+    </div></div>
+    <div class="card">
+      <h4>왜 와우인가</h4>
+      <ul>
+        <li><b>상대 사주 근거</b> + <b>내 행동 대안</b> + <b>냉정한 패턴 지적</b>이 한 화면에. 친구·점집·GPT 누구도 이 셋을 동시에 주지 않습니다.</li>
+        <li>“보내기 전에” 쓰는 기능이라 <b>사용 빈도가 매일</b> 생깁니다(운세 앱의 하루 1회 루틴보다 강한 리텐션).</li>
+        <li>결과 화면 자체가 공유하고 싶은 콘텐츠: “내 썸남 사용설명서” 캡처가 스레드·인스타 바이럴 소재.</li>
+        <li>창업자의 상담 감각(속도 조절, 이야깃거리 먼저)을 프롬프트·룰셋으로 녹이면 경쟁사가 복제하기 어려운 <b>톤과 판단</b>이 됩니다.</li>
+      </ul>
+      <div class="callout gold" style="margin-bottom:0"><b class="t">한 줄 카피 후보</b>“보내기 전에, 그 사람 사주한테 먼저 물어보세요.” / “왜 이러지? 대신, 이런 사람이구나.” / “팩폭은 냉정하게, 편은 끝까지.”</div>
+    </div>
+  </div>
+</section>
+
+<!-- 13 -->
+<section id="s13">
+  <div class="sec-no">13 · FEATURES</div>
+  <h2>필요한 기능</h2>
+  <p class="desc"><span class="pri p0">P0</span> MVP 필수 · <span class="pri p1">P1</span> 3~6개월 · <span class="pri p2">P2</span> 매칭 단계. 각 기능은 해결하는 고객 페인과 연결했습니다.</p>
+  <div class="tw feat"><table>
+    <thead><tr><th>우선</th><th>기능</th><th>내용</th><th>해결하는 페인</th></tr></thead>
+    <tbody>
+      <tr><td><span class="pri p0">P0</span></td><td><b>내 연애 사주</b></td><td>연애 성향, 반복되는 패턴, 끌리는 유형, 조심할 유형. 무료 진입</td><td>자기이해 욕구, 무료 진입</td></tr>
+      <tr><td><span class="pri p0">P0</span></td><td><b>그 사람 사용설명서</b></td><td>상대 생년월일(또는 궁합 초대장)로 연애 성향·연락 스타일·서운 포인트</td><td>상대 속마음 모름</td></tr>
+      <tr><td><span class="pri p0">P0</span></td><td><b>상황 카드 상담</b></td><td>“단답이 왔어요”, “3일째 연락 없음”, “헤어진 지 2주”, “권태기 같아요” 등 카드로 시작하는 AI 상담. 프롬프트 부담 제거</td><td>뻔한 답, 질문 만들기 부담</td></tr>
+      <tr><td><span class="pri p0">P0</span></td><td><b>이렇게 하면 그는? (시뮬레이터)</b></td><td>보낼 카톡·행동 입력 → 예상 반응 + 대안 문장</td><td>다음 행동을 모름</td></tr>
+      <tr><td><span class="pri p0">P0</span></td><td><b>냉정 다이얼 + 반아첨 룰</b></td><td>위로↔팩폭 선택, 상대 관점·내 책임 한 줄 필수</td><td>AI 맞장구, 친구 편향</td></tr>
+      <tr><td><span class="pri p0">P0</span></td><td><b>만세력 엔진 + 근거 노출</b></td><td>결정론 계산, 진태양시·썸머타임 설정 공개, 시간 모름 모드, 같은 입력 같은 답</td><td>돌려막기·계산 오류·일관성</td></tr>
+      <tr><td><span class="pri p0">P0</span></td><td><b>궁합 초대장</b></td><td>링크 공유 → 상대가 직접 입력 → 관계 사용설명서 양쪽 공개</td><td>동의 없는 정보, 바이럴</td></tr>
+      <tr><td><span class="pri p0">P0</span></td><td><b>정직한 결제</b></td><td>미리보기, 정가, 실패 자동 환불, 원탭 해지</td><td>과금 유도·환불 불만</td></tr>
+      <tr><td><span class="pri p0">P0</span></td><td><b>안전 장치</b></td><td>스토킹·자해·데이트폭력 신호 감지 시 전문기관 안내, 재회 상담 경계 존중 가이드</td><td>재회 업계 사고, AI 위기 대응</td></tr>
+      <tr><td><span class="pri p1">P1</span></td><td><b>관계 저널</b></td><td>연애 타임라인 기록 + 월별 운 흐름 겹쳐 보기, 지난 상담 기억</td><td>위로·기록이 재방문 동력</td></tr>
+      <tr><td><span class="pri p1">P1</span></td><td><b>커플 공동 리포트</b></td><td>쌍방 동의, 갈등 방식·필요한 언어·결혼 시기 흐름, 부모님 공유용 요약</td><td>결혼 전 궁합 불안</td></tr>
+      <tr><td><span class="pri p1">P1</span></td><td><b>사람 상담 연결</b></td><td>창업자 방식으로 교육한 연애 전문 상담사. AI 상담 기록을 넘겨 처음부터 설명 안 해도 됨. 연결 시점부터 과금, 불만족 재상담</td><td>상담사 편차, 고가, 반복 설명</td></tr>
+      <tr><td><span class="pri p1">P1</span></td><td>성별 분기 온보딩</td><td>여성: 상대 해석·궁합 / 남성: 연애 고민·내 패턴부터</td><td>남성 진입 장벽</td></tr>
+      <tr><td><span class="pri p1">P1</span></td><td>공유 카드</td><td>“내 썸남 사용설명서”, “냉정 다이얼 5단계 결과” 이미지 공유</td><td>바이럴</td></tr>
+      <tr><td><span class="pri p2">P2</span></td><td><b>궁합 매칭 (쌍방 옵트인)</b></td><td>본인·직장·혼인 인증, 하루 1~3명 소수 정예, 사주 + 가치관 문항 병행, 낮은 궁합도 숨기지 않고 “맞춰 가는 법” 표시</td><td>진정성·피로·외모 위주</td></tr>
+      <tr><td><span class="pri p2">P2</span></td><td>매칭 후 코치</td><td>두 사람 사주 기반 첫 대화 주제·데이트 결·연락 리듬 가이드</td><td>대화 단절</td></tr>
+      <tr><td><span class="pri p2">P2</span></td><td>신뢰·안전</td><td>지인 차단, 사진 블러·공개 범위 통제, 외부 메신저·금전 요구 키워드 경고, 신고 24시간 처리, 사주 서비스와 매칭 프로필 데이터 분리 동의</td><td>사기·가짜 계정·사진 노출</td></tr>
+      <tr><td><span class="pri p2">P2</span></td><td>오프라인 궁합 모임</td><td>“사주 궁합 로테이션 소개팅” 소규모 이벤트(인증 필수)</td><td>콜드스타트, 지역 밀도</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 14 -->
+<section id="s14">
+  <div class="sec-no">14 · OPERATION & BM</div>
+  <h2>운영 방식과 수익 모델 제안</h2>
+  <div class="callout brand"><b class="t">권장 운영 방식: “사람이 먼저, AI가 확장, 매칭은 마지막”</b>
+  창업자가 직접 상담하며 방법론과 사례를 쌓고(품질), 그것을 AI 엔진으로 확장하고(규모), 신뢰와 여성 유저가 충분히 모이면 매칭을 붙입니다(네트워크 효과). 해외 사례(점성술 데이팅 실패 vs 콘텐츠·상담 성공)와 국내 사주 소개팅 앱들의 콜드스타트 실패가 근거입니다.</div>
+
+  <div class="road">
+    <div class="card"><div class="ph">PHASE 0 · 0~2개월</div><h4>가판대 테스트</h4><ul>
+      <li>스레드·인스타에 사연 상담 콘텐츠 연재(주 5회)</li>
+      <li>신청 폼 + 카톡으로 <b>유료 1:1 상담 사전 판매</b>(예: 텍스트 상담 19,000원)</li>
+      <li>상담 100건을 구조화 데이터로 축적(상황, 사주, 조언, 결과)</li>
+    </ul><div class="gate">게이트: 유료 상담 50건, 재구매·추천 30% 이상</div></div>
+    <div class="card"><div class="ph">PHASE 1 · 3~6개월</div><h4>AI 상담 MVP (웹앱)</h4><ul>
+      <li>P0 기능: 내 연애 사주, 사용설명서, 상황 카드, 시뮬레이터, 궁합 초대장</li>
+      <li>앱 출시 전 모바일 웹으로(결제 수수료·심사 부담 감소)</li>
+      <li>창업자 사례 → 프롬프트·룰셋</li>
+    </ul><div class="gate">게이트: 가입 1만, 유료 전환 5%+, D30 리텐션 20%+</div></div>
+    <div class="card"><div class="ph">PHASE 2 · 6~12개월</div><h4>상담사 + 구독</h4><ul>
+      <li>창업자 메소드로 상담사 5~10명 교육·연결</li>
+      <li>관계 저널·커플 리포트로 구독 전환</li>
+      <li>앱 출시, 성별 분기 온보딩</li>
+    </ul><div class="gate">게이트: 월매출 3천만 원, 여성 유저 60%+ 풀 3만 명</div></div>
+    <div class="card"><div class="ph">PHASE 3 · 12개월~</div><h4>궁합 매칭</h4><ul>
+      <li>기존 유저 중 옵트인 회원으로 서울 2030부터 시작</li>
+      <li>오프라인 궁합 모임으로 밀도 확보</li>
+      <li>매칭 후 코치로 연결</li>
+    </ul><div class="gate">게이트: 지역별 활성 회원 밀도, 대화 성사율 측정 후 확장</div></div>
+  </div>
+
+  <h3>수익 모델 (하이브리드)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>상품</th><th>가격(제안)</th><th>근거·벤치마크</th></tr></thead>
+    <tbody>
+      <tr><td><b>무료</b></td><td>내 연애 사주 요약, 사용설명서 미리보기, 상황 카드 하루 1회</td><td>“무료로 볼 거리가 많다”는 칭찬 2위권. 광고는 넣지 않음(광고 과다 불만)</td></tr>
+      <tr><td><b>단건 리포트</b></td><td>4,900 ~ 14,900원</td><td>“9,900원이길래 바로 봤어요”. 타이트사주·젠디 단건 구조, 여운 복채 1,500원~</td></tr>
+      <tr><td><b>구독 “연애 코치”</b></td><td>월 9,900 ~ 14,900원</td><td>무제한 상황 상담·시뮬레이터·관계 저널. 디어리 월 15,000원, 헬로우봇 멤버십 26,000원보다 낮게</td></tr>
+      <tr><td><b>사람 상담</b></td><td>20분 25,000 ~ 30,000원</td><td>사주나루 15분 약 3만 원. 최소 결제 낮추고, 연결 시점부터 과금, 불만족 재상담</td></tr>
+      <tr><td><b>커플 공동 리포트</b></td><td>19,900 ~ 29,900원</td><td>결혼 전 궁합 수요, 인연궁합 22,000원 구조</td></tr>
+      <tr><td><b>매칭 (Phase 3)</b></td><td>인증 회원 월 이용권 + 대화 성사 시 과금(무응답 환불)</td><td>“대화 안 되면 100% 환불” 호평, 재화 과금 불만 회피</td></tr>
+      <tr><td>B2B (옵션)</td><td>결정사·웨딩 업체에 궁합 리포트 공급</td><td>듀오·가연은 사주 매칭 없음</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>핵심 지표 (North Star)</h3>
+  <div class="grid g3">
+    <div class="card"><h4>North Star</h4>주간 <b>“다음 행동을 정한” 상담 수</b> (상담 후 “이렇게 해 볼게요” 선택)</div>
+    <div class="card"><h4>품질 지표</h4>상담 후 7일 “관계가 나아졌다” 응답률. 단기 만족도(아첨에 오염되기 쉬움)와 분리해 측정</div>
+    <div class="card"><h4>성장 지표</h4>궁합 초대장 발송 → 상대 가입 전환율 (바이럴 계수)</div>
+  </div>
+</section>
+
+<!-- 15 -->
+<section id="s15">
+  <div class="sec-no">15 · RISKS</div>
+  <h2>리스크와 대응</h2>
+  <div class="tw"><table>
+    <thead><tr><th>리스크</th><th>내용</th><th>대응</th></tr></thead>
+    <tbody>
+      <tr><td><b>ChatGPT 대체</b></td><td>사주 GPT 누적 590만 명, 운세 앱 MAU 하락</td><td>범용 AI가 못 하는 5가지에 집중: 정확한 계산, 두 사람 맥락 기억, 반아첨, 매칭 네트워크, 사람 상담</td></tr>
+      <tr><td><b>개인정보·제3자 정보</b></td><td>상대 생년월일 무단 입력, 카톡 캡처 업로드(연애의 과학·이루다 사건)</td><td>궁합 초대장(동의 기반) 우선, 상대 정보 기기 저장 옵션, 카톡 원문 저장 안 함, 법률 자문</td></tr>
+      <tr><td><b>차별·낙인 논란</b></td><td>“태어난 날로 사람을 거른다”, 특정 살·일주 낮은 점수</td><td>점수 없는 궁합, 노출 차단 금지, 가치관 문항 병행, “결과를 보장하지 않는다” 고지</td></tr>
+      <tr><td><b>사기·가짜 계정</b> (매칭)</td><td>아만다 공정위 제재, 사주연·미리 소개팅 리뷰</td><td>본인·직장·혼인 인증, 운영 계정 금지 공개 약속, 금전 키워드 경고, 신고자 보호</td></tr>
+      <tr><td><b>재회 상담의 위험</b></td><td>스토킹 조장, 고가 상술 업계와 동일시</td><td>경계 존중 가이드, 위험 행동 경고, 고가 장기 상품 없음</td></tr>
+      <tr><td><b>콜드스타트</b> (매칭)</td><td>여운 “이상적 궁합 상대 매칭 제한적”, 지방 밀도 부족</td><td>상담 앱으로 풀을 먼저 확보, 서울 2030 한정 시작, 오프라인 모임</td></tr>
+      <tr><td><b>전환율 증명</b></td><td>‘이해·존중형’은 ‘욕망 자극형’보다 클릭 유도가 약할 수 있음</td><td>훅은 강하게(“그 사람 진짜 속마음”), 내용은 따뜻하게. 카피 A/B로 검증</td></tr>
+      <tr><td>AI 해석 품질</td><td>성패의 핵심. 다 하려는 툴은 품질 저하</td><td>MVP는 연애 상황 카드 20개로 좁게 시작, 창업자 검수 루프</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<!-- 16 -->
+<section id="s16">
+  <div class="sec-no">16 · VALIDATION</div>
+  <h2>PMF 검증 플랜</h2>
+  <p class="desc">위키 지식 ‘만들기 전에 팔아보기’ 4단계를 이 서비스에 적용했습니다. 원칙: 고객 인터뷰 → SNS 반응 → 랜딩 테스트 → 사전 판매. 최소 3단계까지 통과한 뒤 개발합니다.</p>
+  <div class="grid g2">
+    <div class="card"><span class="tag">1주 차</span><h4>① 고객 인터뷰 (맘 테스트)</h4>
+      <p>2030 연애 고민자 10명. “이런 앱 쓰실래요?”가 아니라 <b>과거 행동</b>을 묻습니다.</p>
+      <ul class="chk">
+        <li>마지막으로 연애 때문에 잠 못 잔 날, 무엇을 했나요?</li>
+        <li>그때 누구에게 물어봤고, 무엇이 아쉬웠나요?</li>
+        <li>사주·타로·상담에 돈을 써 본 적 있나요? 얼마, 어디서, 만족했나요?</li>
+        <li>상대 생일로 궁합을 본 적 있나요? 결과를 보고 뭘 했나요?</li>
+        <li>ChatGPT에 연애 고민을 물어본 적 있나요? 무엇이 별로였나요?</li>
+      </ul></div>
+    <div class="card"><span class="tag">2주 차</span><h4>② SNS 반응 테스트</h4>
+      <p>문제 자체를 콘텐츠로. 저장·공유·댓글로 가장 뾰족한 고민을 찾습니다.</p>
+      <ul>
+        <li>“단답 오는 남자, 사주별 진짜 이유 5가지”</li>
+        <li>“이 일간 남자에게 절대 보내면 안 되는 카톡”</li>
+        <li>“궁합 나쁘다는 말 들었을 때 읽어야 할 글”</li>
+        <li>“재회 상담에 100만 원 쓰기 전에 꼭 알아야 할 것”</li>
+        <li>댓글로 사연 받기 → 1:1 상담 신청 전환율 측정</li>
+      </ul></div>
+    <div class="card"><span class="tag">3주 차</span><h4>③ 랜딩 페이지 테스트</h4>
+      <p>한 문장 가치 + 기능 3개 + <b>[사전 결제]</b> 버튼. 소액 광고 1주.</p>
+      <ul>
+        <li>A안 “보내기 전에, 그 사람 사주한테 먼저 물어보세요”</li>
+        <li>B안 “냉정하지만 내 편인 연애 사주 상담”</li>
+        <li>C안 “왜 이러지? 대신, 이런 사람이구나”</li>
+        <li>목표: 이메일 전환 5%+, 결제 버튼 클릭 2%+</li>
+      </ul></div>
+    <div class="card"><span class="tag">4주 차</span><h4>④ 사전 판매</h4>
+      <p>실제로 돈을 받아 봅니다. 가장 강한 PMF 신호.</p>
+      <ul>
+        <li>“창업자 직접 상담 + 그 사람 사용설명서” 19,000원 한정 50명</li>
+        <li>출시 전 구독 얼리버드(연간 50% 할인)</li>
+        <li>성공 기준: 50명 완판, 상담 후 추천 의향 8/10 이상</li>
+      </ul></div>
+  </div>
+  <div class="callout ok"><b class="t">PMF 신호 체크</b>상담 신청이 콘텐츠보다 빠르게 쌓이고(Pull), 써 본 사람이 친구에게 궁합 초대장을 보내고, 광고를 꺼도 신청이 들어오면 PMF에 가까워진 것입니다. 할인·이벤트로 밀어야만 움직이면 아직입니다.</div>
+</section>
+
+<!-- 17 -->
+<section id="s17">
+  <div class="sec-no">17 · DECISIONS</div>
+  <h2>다음에 결정할 것</h2>
+  <div class="grid g2">
+    <div class="card"><h4>결정 사항</h4><ol>
+      <li><b>첫 타깃</b>: P1(썸·연락 불안형 여성) 단일 집중 vs P1+P2(재회) 동시</li>
+      <li><b>브랜드 화자</b>: 창업자 실명 IP vs 캐릭터(“냉정한 언니/오빠”) vs 둘의 결합</li>
+      <li><b>재회 카테고리</b>: 넣을지, 넣는다면 “관계 진단형”으로 한정할지</li>
+      <li><b>매칭 시점</b>: Phase 3 게이트 수치 확정</li>
+      <li><b>사람 상담사</b>: 창업자 단독 → 상담사 교육 시점과 수익 배분</li>
+    </ol></div>
+    <div class="card"><h4>후속 검증 (데이터 공백)</h4><ul>
+      <li>더쿠·네이트판·블라인드 원문 정성 조사, 인터뷰 10~15명</li>
+      <li>Google Play 리뷰 크롤링으로 정량 보완</li>
+      <li>핵심 경쟁사 4곳(타이트사주, 미리 소개팅, 여운, 사주나루) 직접 가입·결제 체험</li>
+      <li>모든 가격 공식 페이지 재확인</li>
+      <li>상대방 생년월일 처리·궁합 매칭의 개인정보보호법 해석 법률 자문</li>
+      <li>‘냉정’ vs ‘따뜻’ 카피 A/B로 톤 선호 정량 확인</li>
+    </ul></div>
+  </div>
+</section>
+
+<!-- sources -->
+<section id="s18">
+  <div class="sec-no">SOURCES</div>
+  <h2>주요 출처</h2>
+  <p class="desc">수치는 채택 전 원문 재확인을 권장합니다. 앱스토어 리뷰는 노출 일부이며 전체를 대표하지 않습니다.</p>
+  <ul class="src">
+    <li><a href="https://magazine.hankyung.com/job-joy/article/202604245464d" target="_blank" rel="noopener">한경 잡앤조이: 운세 시장 1.4조</a></li>
+    <li><a href="https://www.dailian.co.kr/news/view/1662194/" target="_blank" rel="noopener">데일리안: 엠브레인 점술 이용 조사</a></li>
+    <li><a href="https://www.mt.co.kr/society/2026/05/01/2026050108361664957" target="_blank" rel="noopener">머니투데이: 한국갤럽 사주·궁합 2026</a></li>
+    <li><a href="https://www.hankyung.com/article/202611261690H" target="_blank" rel="noopener">한국경제: 타이트사주</a></li>
+    <li><a href="https://www.mt.co.kr/future/2026/08/16/2026080417541357071" target="_blank" rel="noopener">머니투데이: 타이트사주 연애 퍼널</a></li>
+    <li><a href="https://v.daum.net/v/20251211210300627" target="_blank" rel="noopener">조선: 사주나루·사주천궁·점신 실적</a></li>
+    <li><a href="https://www.heraldk.com/article/2026021004400018775" target="_blank" rel="noopener">헤럴드경제: 사주 GPT와 운세앱 MAU</a></li>
+    <li><a href="https://www.thevaluenews.co.kr/news/182203" target="_blank" rel="noopener">더밸류뉴스: 가연 사주·궁합 신뢰 조사</a></li>
+    <li><a href="https://www.segye.com/newsView/20261120509836" target="_blank" rel="noopener">세계일보: PMI 2026 연애 인식</a></li>
+    <li><a href="https://magazine.hankyung.com/money/article/202609183239c" target="_blank" rel="noopener">한경머니: AI에게 고민 털어놓기 조사</a></li>
+    <li><a href="https://news.stanford.edu/stories/2026/03/ai-advice-sycophantic-models-research" target="_blank" rel="noopener">Stanford: AI 아첨 연구</a></li>
+    <li><a href="https://sensortower.com/ko/blog/state-of-korea-dating-app-market" target="_blank" rel="noopener">Sensor Tower: 한국 데이팅앱 시장</a></li>
+    <li><a href="https://www.hankyung.com/article/202608068616H" target="_blank" rel="noopener">한국경제: 데이팅앱 인식·성비</a></li>
+    <li><a href="https://www.newsis.com/view/NISX20260723_0003720840" target="_blank" rel="noopener">뉴시스: 결혼중개 피해구제</a></li>
+    <li><a href="https://www.segye.com/newsView/20261012512478" target="_blank" rel="noopener">세계일보: 결정사 환급률</a></li>
+    <li><a href="https://view.asiae.co.kr/en/article/2023080214054568806" target="_blank" rel="noopener">아시아경제: 재회 컨설팅 실태</a></li>
+    <li><a href="https://www.fnnews.com/news/202210141037172985" target="_blank" rel="noopener">파이낸셜뉴스: 연애 고민 상담 대상</a></li>
+    <li><a href="https://www.pewresearch.org/internet/2023/02/02/the-experiences-of-u-s-online-daters/" target="_blank" rel="noopener">Pew: 온라인 데이팅 경험</a></li>
+    <li><a href="https://www.globaldatinginsights.com/news/new-forbes-study-explores-dating-app-burnout/" target="_blank" rel="noopener">Forbes Health: 데이팅앱 피로</a></li>
+    <li><a href="https://biz.newdaily.co.kr/site/data/html/2025/05/29/2025052900201.amp.html" target="_blank" rel="noopener">뉴데일리: 아만다 가짜 계정 공정위</a></li>
+    <li><a href="https://hankyung.com/article/202610228757H" target="_blank" rel="noopener">한국경제: 로맨스스캠 통계</a></li>
+    <li><a href="https://joinzodia.com/co-star-review.html" target="_blank" rel="noopener">Joinzodia: Co-Star 저평점 분석</a></li>
+    <li><a href="https://ca.trustpilot.com/review/nebula.app" target="_blank" rel="noopener">Trustpilot: Nebula</a></li>
+    <li><a href="https://news.bloomberglaw.com/private-equity/ai-lab-midjourney-buys-astrology-startup-co-star-plans-new-apps" target="_blank" rel="noopener">Bloomberg Law: Co-Star 인수</a></li>
+    <li><a href="https://techcrunch.com/2020/07/20/after-numerous-rejections-strucks-dating-app-for-the-co-star-crowd-hits-the-app-store/amp" target="_blank" rel="noopener">TechCrunch: Struck</a></li>
+    <li><a href="https://m.cafe.daum.net/subdued20club/LxCT/307823" target="_blank" rel="noopener">여성시대: 운세앱 20개 비교 후기</a></li>
+    <li><a href="https://www.instiz.net/name/50010970" target="_blank" rel="noopener">인스티즈: 포스텔러 후기</a></li>
+    <li><a href="https://apps.apple.com/kr/app/id960571015?see-all=reviews" target="_blank" rel="noopener">App Store: 점신</a> · <a href="https://apps.apple.com/kr/app/id1262949138?see-all=reviews" target="_blank" rel="noopener">포스텔러</a> · <a href="https://apps.apple.com/kr/app/id1294957719?see-all=reviews" target="_blank" rel="noopener">헬로우봇</a></li>
+    <li><a href="https://apps.apple.com/kr/app/id1483004283" target="_blank" rel="noopener">App Store: 미리 소개팅</a> · <a href="https://apps.apple.com/kr/app/id6740394493" target="_blank" rel="noopener">여운</a> · <a href="https://apps.apple.com/kr/app/id6749792996?see-all=reviews" target="_blank" rel="noopener">사주연</a></li>
+    <li><a href="https://apps.apple.com/kr/app/id1663714546?see-all=reviews" target="_blank" rel="noopener">App Store: 사주나루</a> · <a href="https://apps.apple.com/kr/app/id1523393136?see-all=reviews" target="_blank" rel="noopener">천명</a> · <a href="https://apps.apple.com/kr/app/id1481933020?see-all=reviews" target="_blank" rel="noopener">더사주</a></li>
+    <li><a href="https://apps.apple.com/KR/app/id1261209014" target="_blank" rel="noopener">App Store: 위피</a> · <a href="https://apps.apple.com/KR/app/id547702041" target="_blank" rel="noopener">틴더</a> · <a href="https://apps.apple.com/KR/app/id427242564" target="_blank" rel="noopener">정오의데이트</a> · <a href="https://apps.apple.com/KR/app/id1522829756" target="_blank" rel="noopener">블릿</a></li>
+    <li><a href="https://apps.apple.com/kr/app/id1547399137?see-all=reviews" target="_blank" rel="noopener">App Store: 사주GPT</a> · <a href="https://apps.apple.com/kr/app/6740840101?see-all=reviews" target="_blank" rel="noopener">젠디</a> · <a href="https://apps.apple.com/kr/app/id6739197427?see-all=reviews" target="_blank" rel="noopener">디어리</a></li>
+    <li><a href="https://fatey.app/about" target="_blank" rel="noopener">fatey</a> · <a href="https://maily.so/unsexybusinesskr/posts/92zew8j7zep" target="_blank" rel="noopener">젠디 성장 사례</a> · <a href="https://www.venturesquare.net/1080352/" target="_blank" rel="noopener">벤처스퀘어: AI 사주 트렌드</a></li>
+    <li><a href="https://v.daum.net/v/qNVmyMJ6gb" target="_blank" rel="noopener">최지혜 칼럼: 틴더 사주 언급 증가</a></li>
+  </ul>
+  <div class="foot">작성: 사업기획 리서치 · 위키 방법론(PMF 사전 검증 4단계, 시장 프레이밍, 페인포인트 리뷰 마이닝) 적용 · 2026-12-06</div>
+</section>
+
+</main>
+</div>
+
+<script>
+(function(){
+  var toc=document.getElementById('toc'),bar=document.getElementById('mbar');
+  var links=[].slice.call(toc.querySelectorAll('a'));
+  links.forEach(function(a){var b=document.createElement('a');b.href=a.getAttribute('href');b.textContent=a.textContent.replace(/^\d+\s|^출처/,function(m){return m==='출처'?'출처':''}).trim();bar.appendChild(b);});
+  var mlinks=[].slice.call(bar.querySelectorAll('a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function onScroll(){
+    var y=window.scrollY+120,idx=0;
+    secs.forEach(function(s,i){if(s&&s.offsetTop<=y)idx=i;});
+    links.forEach(function(a,i){a.classList.toggle('on',i===idx)});
+    mlinks.forEach(function(a,i){
+      var on=i===idx; if(on&&!a.classList.contains('on')){a.classList.add('on');var l=a.offsetLeft-bar.clientWidth/2+a.clientWidth/2;bar.scrollTo({left:l,behavior:'smooth'});} else if(!on)a.classList.remove('on');
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
